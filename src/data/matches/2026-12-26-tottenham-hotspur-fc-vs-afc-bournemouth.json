@@ -1,0 +1,191 @@
+{
+  "slug": "2026-12-26-tottenham-hotspur-fc-vs-afc-bournemouth",
+  "source": "football-data",
+  "externalId": "560709",
+  "apiFootballFixtureId": 1557536,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T15:00:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham",
+    "standing": {
+      "position": 12,
+      "points": 20,
+      "played": 16,
+      "won": 5,
+      "draw": 5,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 17
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Sunderland",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "Fulham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Arsenal",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Hull City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Liverpool",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "T. Adarabioyo (Calf Injury)",
+      "M. Mudryk (Calf Injury)",
+      "W. Odobert (Knee Injury - ACL)",
+      "Savio (Muscle Injury)",
+      "X. Simons (Knee Injury - ACL)"
+    ]
+  },
+  "away": {
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth",
+    "standing": {
+      "position": 11,
+      "points": 23,
+      "played": 16,
+      "won": 6,
+      "draw": 5,
+      "lost": 5,
+      "goalsFor": 22,
+      "goalsAgainst": 22
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Fulham",
+        "score": "2:1",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Brighton Hove",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Hull City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Arsenal",
+        "score": "1:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Coventry City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "J. Sanchez (Ankle Injury)",
+      "A. Toth (Hamstring Injury)"
+    ]
+  },
+  "h2h": [
+    {
+      "date": "2026-01-07",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Tottenham",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-08-30",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Bournemouth",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-03-09",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Bournemouth",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-12-05",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Tottenham",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2023-12-31",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Bournemouth",
+      "homeScore": 3,
+      "awayScore": 1
+    }
+  ],
+  "odds": {
+    "home": 2.2,
+    "draw": 3.4,
+    "away": 3,
+    "over25": 3.75,
+    "under25": 1.25,
+    "bttsYes": 3.75,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Матч двух соседних по таблице команд: Борнмут набрал на 3 очка больше, но Тоттенхэм играет дома. Обе команды в нестабильной форме, а личные встречи в последние годы чаще складываются в пользу Борнмута. Ожидается упорная игра с небольшим количеством голов.",
+    "formAnalysis": "Тоттенхэм в последних 5 турах набрал 5 очков (1 победа, 2 ничьи, 2 поражения) и забил лишь 5 мячей, при этом дома сыграл вничью с Фулхэмом и Арсеналом. Борнмут также набрал 5 очков (1 победа, 2 ничьи, 2 поражения), но пропустил 8 мячей, включая разгром от Арсенала 1:4. По таблице Борнмут выше на одну строчку и имеет на 3 очка больше, однако разница мячей у команд одинаковая (17:17 у Тоттенхэма и 22:22 у Борнмута). Обе команды демонстрируют среднюю результативность и нестабильность.",
+    "injuriesAndContext": "У Тоттенхэма обширный список травмированных (5 игроков, включая Одобера и Симона), что ослабляет глубину состава. У Борнмута потери меньше (2 игрока). Домашнее поле даёт Тоттенхэму небольшое преимущество, но турнирная мотивация высока у обеих команд — они борются за место в верхней половине таблицы.",
+    "trends": [
+      "В последних 5 матчах Тоттенхэма тотал меньше 2.5 голов сыграл в 4 из 5 игр",
+      "Борнмут в последних 5 матчах пропустил 8 мячей, но забил только 4",
+      "В личных встречах Борнмут выиграл 3 из последних 5 матчей у Тоттенхэма"
+    ],
+    "market": "UNDER_2_5",
+    "label": "Тотал меньше 2.5",
+    "probability": 62,
+    "odds": 1.25,
+    "reasoning": "Обе команды в последних турах показывают низкую результативность: Тоттенхэм забил 5 мячей в 5 играх, Борнмут — 4. Личные встречи также не отличаются обилием голов (в 3 из 5 было меньше 2.5). Кэф на тотал меньше 2.5 составляет 1.25, что отражает высокую вероятность, но для прогноза с учётом нестабильности атаки обеих команд это оптимальный выбор."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:09.372Z",
+  "updatedAt": "2026-12-25T15:52:09.372Z"
+}

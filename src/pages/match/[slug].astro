@@ -1,0 +1,190 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {
+  formResultRu,
+  formatKickoffRu,
+  formatShortDateRu,
+  getAllMatches,
+  getOutcomeMeta,
+} from '../../lib/matches';
+import type { MatchRecord } from '../../lib/types';
+
+export function getStaticPaths() {
+  const matches = getAllMatches();
+  return matches.map((match) => ({
+    params: { slug: match.slug },
+    props: { match },
+  }));
+}
+
+interface Props {
+  match: MatchRecord;
+}
+
+const { match } = Astro.props;
+const isFinished = match.status !== 'scheduled';
+const outcome = getOutcomeMeta(match.result?.outcome);
+const title = `${match.home.name} — ${match.away.name}: прогноз (${match.league.name})`;
+---
+
+<Layout title={title} description={match.ai.summary}>
+  <a href="/" class="back-link">← Ко всем матчам</a>
+
+  <section class="match-hero">
+    <div class="match-hero-meta">
+      <span class="league-tag">{match.league.name} · {match.league.country}</span>
+      <span>{formatKickoffRu(match.kickoffUtc)}</span>
+    </div>
+
+    <div class="scoreboard">
+      <div class="scoreboard-team">{match.home.name}</div>
+      <div class="scoreboard-center">
+        {isFinished && match.result ? (
+          <>
+            <div class="scoreboard-score">
+              {match.result.homeScore} : {match.result.awayScore}
+            </div>
+            <span class={`badge ${outcome.className}`}>Прогноз: {outcome.label}</span>
+          </>
+        ) : (
+          <>
+            <div class="scoreboard-score">VS</div>
+            <span class="badge badge-pending">Матч ожидается</span>
+          </>
+        )}
+      </div>
+      <div class="scoreboard-team">{match.away.name}</div>
+    </div>
+  </section>
+
+  <section class="ai-pick-box">
+    <div class="ai-pick-header">
+      <span class="ai-pick-title">Основной прогноз</span>
+      {match.ai.odds ? <span class="badge badge-pending">Кэф {match.ai.odds.toFixed(2)}</span> : null}
+    </div>
+    <div class="ai-pick-main">{match.ai.label}</div>
+    <p>{match.ai.reasoning}</p>
+
+    <div class="prob-bar-wrap">
+      <div class="prob-bar-labels">
+        <span>Оценка вероятности</span>
+        <strong>{match.ai.probability}%</strong>
+      </div>
+      <div class="prob-bar">
+        <div class="prob-bar-fill" style={`width: ${match.ai.probability}%`}></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-grid">
+    <article class="panel">
+      <h2>Краткий вывод</h2>
+      <p>{match.ai.summary}</p>
+    </article>
+
+    <article class="panel">
+      <h2>Разбор формы</h2>
+      <p>{match.ai.formAnalysis}</p>
+    </article>
+
+    <article class="panel">
+      <h2>Травмы и контекст</h2>
+      <p>{match.ai.injuriesAndContext}</p>
+      {(match.home.injuries.length > 0 || match.away.injuries.length > 0) && (
+        <div class="injuries-list">
+          {match.home.injuries.length > 0 && (
+            <div><strong>{match.home.shortName || match.home.name}:</strong> {match.home.injuries.join(', ')}</div>
+          )}
+          {match.away.injuries.length > 0 && (
+            <div><strong>{match.away.shortName || match.away.name}:</strong> {match.away.injuries.join(', ')}</div>
+          )}
+        </div>
+      )}
+    </article>
+
+    <article class="panel">
+      <h2>Ключевые тренды</h2>
+      <ul class="trends-list">
+        {match.ai.trends.map((trend) => (
+          <li>{trend}</li>
+        ))}
+      </ul>
+    </article>
+  </section>
+
+  <section class="detail-grid">
+    <article class="panel">
+      <h2>Последние 5 матчей</h2>
+      {[match.home, match.away].map((team) => (
+        <div class="form-team-block">
+          <div class="form-team-header">
+            <span>{team.name}</span>
+            {team.standing ? (
+              <span class="standing-mini">
+                {team.standing.position}-е место · {team.standing.points} очк. ({team.standing.goalsFor}:{team.standing.goalsAgainst})
+              </span>
+            ) : null}
+          </div>
+
+          <div class="form-pills">
+            {team.last5.map((g) => (
+              <span class={`form-pill form-${g.result}`} title={`${g.opponent} (${g.score})`}>
+                {formResultRu(g.result)}
+              </span>
+            ))}
+          </div>
+
+          {team.last5.length > 0 ? (
+            <table class="mini-table">
+              <tbody>
+                {team.last5.map((g) => (
+                  <tr>
+                    <td>{formatShortDateRu(g.date)}</td>
+                    <td class="strong">{g.isHome ? 'Дома' : 'Выезд'} · {g.opponent}</td>
+                    <td class="right strong">{g.score}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ) : (
+            <p>Нет данных о последних играх.</p>
+          )}
+        </div>
+      ))}
+    </article>
+
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+      <article class="panel">
+        <h2>Личные встречи (H2H)</h2>
+        {match.h2h.length > 0 ? (
+          <table class="mini-table">
+            <tbody>
+              {match.h2h.map((h) => (
+                <tr>
+                  <td>{formatShortDateRu(h.date)}</td>
+                  <td class="strong">{h.homeTeam} — {h.awayTeam}</td>
+                  <td class="right strong">{h.homeScore}:{h.awayScore}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p>Недавних очных встреч в базе нет.</p>
+        )}
+      </article>
+
+      {match.odds && (match.odds.home || match.odds.over25 || match.odds.bttsYes) ? (
+        <article class="panel">
+          <h2>Коэффициенты {match.odds.bookmaker ? `(${match.odds.bookmaker})` : ''}</h2>
+          <div class="odds-row">
+            {match.odds.home ? <div class="odd-item"><div class="odd-name">П1</div><div class="odd-val">{match.odds.home.toFixed(2)}</div></div> : null}
+            {match.odds.draw ? <div class="odd-item"><div class="odd-name">Ничья</div><div class="odd-val">{match.odds.draw.toFixed(2)}</div></div> : null}
+            {match.odds.away ? <div class="odd-item"><div class="odd-name">П2</div><div class="odd-val">{match.odds.away.toFixed(2)}</div></div> : null}
+            {match.odds.over25 ? <div class="odd-item"><div class="odd-name">ТБ 2.5</div><div class="odd-val">{match.odds.over25.toFixed(2)}</div></div> : null}
+            {match.odds.bttsYes ? <div class="odd-item"><div class="odd-name">ОЗ — да</div><div class="odd-val">{match.odds.bttsYes.toFixed(2)}</div></div> : null}
+          </div>
+        </article>
+      ) : null}
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,174 @@
+{
+  "slug": "2026-12-26-aston-villa-fc-vs-leeds-united-fc",
+  "source": "football-data",
+  "externalId": "560702",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T12:30:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "standing": {
+      "position": 7,
+      "points": 25,
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Everton",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Crystal Palace",
+        "score": "3:3",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-08",
+        "opponent": "PSG",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Coventry City",
+        "score": "6:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-21",
+        "opponent": "Chelsea",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "standing": {
+      "position": 5,
+      "points": 27,
+      "played": 16,
+      "won": 7,
+      "draw": 6,
+      "lost": 3,
+      "goalsFor": 22,
+      "goalsAgainst": 12
+    },
+    "last5": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Coventry City",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Man City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Ipswich Town",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Liverpool",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Fulham",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-02-21",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-11-23",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Aston Villa",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2023-01-13",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2022-10-02",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Aston Villa",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "date": "2022-03-10",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Aston Villa",
+      "homeScore": 0,
+      "awayScore": 3
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Матч двух команд из верхней половины таблицы: Aston Villa набрала отличный ход, но Leeds United — самая надёжная оборона лиги (12 пропущенных). Ожидается плотная борьба с небольшим количеством голов, где хозяева имеют лёгкое преимущество за счёт домашнего поля и атакующей формы.",
+    "formAnalysis": "Aston Villa в последних 5 матчах одержала 3 победы и 2 ничьи, забив 14 голов, включая разгром Ковентри 6:0 и победу над Челси 2:0 на выезде. Leeds United также в хорошей форме: 3 победы, 1 ничья и 1 поражение, при этом команда пропустила всего 3 гола в этих встречах. По таблице Leeds выше (5-е место, 27 очков против 25 у Villa), но разница в классе минимальна. Villa больше забивает, Leeds надёжнее в обороне — это обещает сбалансированный матч.",
+    "injuriesAndContext": "Данных о травмах нет, обе команды подходят в оптимальном составе. Домашнее поле даёт Aston Villa небольшое преимущество, но Leeds United мотивирована удержаться в топ-5 и имеет лучшую оборону в лиге. Турнирная плотность в верхней части таблицы означает, что обе команды будут играть осторожно, не желая терять очки.",
+    "trends": [
+      "Leeds United пропустила всего 12 голов в 16 матчах — лучший показатель в лиге",
+      "Aston Villa забила 14 голов в последних 5 матчах, но пропустила 5",
+      "В личных встречах последних лет преобладают низовые результаты: 1:1, 1:2, 2:1, 0:0, 0:3"
+    ],
+    "market": "UNDER_2_5",
+    "label": "Тотал меньше 2.5",
+    "probability": 58,
+    "odds": null,
+    "reasoning": "Leeds United обладает самой надёжной обороной в лиге, а Aston Villa в последних матчах часто играет результативно, но против топ-обороны будет сложнее. Личные встречи последних лет в основном низовые, и обе команды мотивированы не проиграть в плотной турнирной борьбе. Тотал меньше 2.5 выглядит наиболее вероятным исходом."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:06.116Z",
+  "updatedAt": "2026-12-25T15:52:06.116Z"
+}

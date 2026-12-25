@@ -1,0 +1,158 @@
+{
+  "slug": "2026-12-26-hull-city-afc-vs-liverpool-fc",
+  "source": "football-data",
+  "externalId": "560710",
+  "apiFootballFixtureId": 1557532,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T17:30:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "standing": {
+      "position": 9,
+      "points": 24,
+      "played": 16,
+      "won": 6,
+      "draw": 6,
+      "lost": 4,
+      "goalsFor": 22,
+      "goalsAgainst": 16
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Crystal Palace",
+        "score": "3:2",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Nottingham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Bournemouth",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Tottenham",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Man City",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "L. Coyle (Head Injury)",
+      "R. Giles (Calf Injury)",
+      "T. Iroegbunam (Hamstring Injury)",
+      "E. Matazo (Knee Injury)",
+      "O. McBurnie (Leg Injury)"
+    ]
+  },
+  "away": {
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "standing": {
+      "position": 4,
+      "points": 29,
+      "played": 16,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 16
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Sunderland",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Chelsea",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Porto",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Leeds United",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Tottenham",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "R. Araujo (Yellow Cards)",
+      "C. Bradley (Knee Injury)",
+      "H. Ekitike (Achilles Tendon Injury)",
+      "W. Endo (Calf Injury)",
+      "R. Gravenberch (Heel Injury)"
+    ]
+  },
+  "h2h": [],
+  "odds": {
+    "home": 5,
+    "draw": 4.2,
+    "away": 1.5,
+    "over25": 3.4,
+    "under25": 1.3,
+    "bttsYes": 3.75,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Ливерпуль — явный фаворит в матче с Халл Сити, несмотря на потери в составе. Хозяева показывают неплохую форму, но класс гостей выше, и коэффициент на победу Ливерпуля это подтверждает.",
+    "formAnalysis": "Халл Сити за последние 5 матчей набрал 10 очков (3 победы, 1 ничья, 1 поражение) и занимает 9-е место с 24 очками. Ливерпуль за тот же отрезок набрал 7 очков (2 победы, 1 ничья, 2 поражения), но его соперники были сильнее, и команда идёт на 4-м месте с 29 очками. В целом форма хозяев выглядит стабильнее, но Ливерпуль демонстрирует способность побеждать в важных матчах (например, против Тоттенхэма).",
+    "injuriesAndContext": "У Халл Сити отсутствуют пять игроков, включая ключевых полузащитников и защитников, что ослабляет глубину состава. Ливерпуль также имеет потери (Гравенберх, Брэдли, Эндо и др.), но его скамейка длиннее. Домашнее поле может помочь Халл Сити, но турнирная мотивация Ливерпуля (борьба за топ-4) выше.",
+    "trends": [
+      "Халл Сити выиграл 3 из последних 5 матчей, но уступил Ман Сити.",
+      "Ливерпуль проиграл 2 из последних 5, но одержал победу над Тоттенхэмом.",
+      "В личных встречах нет данных, но Ливерпуль исторически доминирует над командами нижней половины таблицы."
+    ],
+    "market": "2",
+    "label": "Победа Ливерпуля",
+    "probability": 68,
+    "odds": 1.5,
+    "reasoning": "Ливерпуль имеет более высокий класс и турнирные амбиции, а коэффициент 1.5 отражает уверенность букмекеров. Несмотря на травмы, глубина состава гостей позволяет компенсировать потери, тогда как у Халл Сити отсутствуют несколько ключевых игроков. Победа Ливерпуля — наиболее вероятный исход."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:21.559Z",
+  "updatedAt": "2026-12-25T15:52:21.559Z"
+}

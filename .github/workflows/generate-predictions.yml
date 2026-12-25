@@ -1,0 +1,53 @@
+name: Generate AI Football Predictions
+
+on:
+  schedule:
+    # Каждый день в 08:00 UTC (11:00 МСК) — собирает матчи на завтра
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Дата матчей (YYYY-MM-DD, по умолчанию завтра)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Generate predictions
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          MAX_MATCHES_PER_RUN: '12'
+          MAX_TOP_ENRICHMENTS: '3'
+        run: |
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            npm run pipeline:generate -- --date=${{ github.event.inputs.date }}
+          else
+            npm run pipeline:generate
+          fi
+
+      - name: Commit and push new predictions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/matches/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): add AI predictions"
+            git push
+          else
+            echo "No new predictions to commit."
+          fi

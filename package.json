@@ -1,0 +1,17 @@
+{
+  "name": "football-ai-predictions",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "pipeline:generate": "node scripts/generate.mjs",
+    "pipeline:settle": "node scripts/settle.mjs",
+    "test": "node --test scripts/**/*.test.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.7.0"
+  }
+}

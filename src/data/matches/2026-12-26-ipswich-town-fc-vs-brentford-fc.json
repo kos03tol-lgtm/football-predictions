@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-26-ipswich-town-fc-vs-brentford-fc",
+  "source": "football-data",
+  "externalId": "560711",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T15:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "standing": {
+      "position": 19,
+      "points": 12,
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "goalsFor": 18,
+      "goalsAgainst": 35
+    },
+    "last5": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Aston Villa",
+        "score": "2:2",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Coventry City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Leeds United",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Newcastle",
+        "score": "0:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Brighton Hove",
+        "score": "0:4",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "standing": {
+      "position": 6,
+      "points": 25,
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 17
+    },
+    "last5": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Man United",
+        "score": "4:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Arsenal",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Man City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Fulham",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Newcastle",
+        "score": "1:4",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2025-05-10",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-10-26",
+      "homeTeam": "Brentford",
+      "awayTeam": "Ipswich Town",
+      "homeScore": 4,
+      "awayScore": 3
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Брентфорд — явный фаворит в матче с аутсайдером АПЛ. Ипсвич находится в глубоком кризисе, проиграв 4 из 5 последних матчей, а Брентфорд демонстрирует стабильную игру и занимает 6-е место.",
+    "formAnalysis": "Ипсвич Таун провалил последние 5 туров: 1 ничья и 4 поражения с общим счётом 3:13. Команда занимает 19-е место с 12 очками и худшей разницей мячей (-17). Брентфорд, напротив, набрал 8 очков в последних 5 играх (2 победы, 2 ничьи, 1 поражение), забив 9 мячей. Разница в классе и текущей форме очевидна.",
+    "injuriesAndContext": "Данных о травмах нет, но турнирная мотивация на стороне Брентфорда, который борется за еврокубки. Ипсвич пытается избежать вылета, но домашнее поле не даёт ему преимущества: в последних 5 матчах дома всего 1 ничья и 1 поражение. Брентфорд в гостях выиграл 2 из 3 последних матчей.",
+    "trends": [
+      "Ипсвич проиграл 4 из 5 последних матчей",
+      "Брентфорд не проигрывает в 4 из 5 последних игр",
+      "В личных встречах Брентфорд одержал 2 победы из 2"
+    ],
+    "market": "2",
+    "label": "Победа Брентфорда",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Брентфорд значительно превосходит Ипсвич по всем показателям: турнирное положение, форма, история личных встреч. Ипсвич демонстрирует слабую оборону (35 пропущенных мячей) и низкую результативность. Победа гостей — наиболее вероятный исход."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:12.229Z",
+  "updatedAt": "2026-12-25T15:52:12.229Z"
+}

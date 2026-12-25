@@ -1,0 +1,139 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {
+  formatKickoffRu,
+  getAllMatches,
+  getOutcomeMeta,
+  getSortedMatchesForHome,
+  getUniqueLeagues,
+} from '../lib/matches';
+
+const allMatches = getSortedMatchesForHome(getAllMatches());
+const leagues = getUniqueLeagues(allMatches);
+---
+
+<Layout title="Прогнозы на футбол — РПЛ и топ-лиги Европы">
+  <section class="hero">
+    <h1>Прогнозы на футбол</h1>
+    <p>Ежедневные разборы матчей РПЛ и топ-лиг Европы с проверкой итогов после финального свистка.</p>
+  </section>
+
+  <section class="controls" aria-label="Фильтры матчей">
+    <div class="tab-group" role="tablist">
+      <button class="pill-btn active" data-status-filter="all" type="button">Все ({allMatches.length})</button>
+      <button class="pill-btn" data-status-filter="scheduled" type="button">
+        Предстоящие ({allMatches.filter((m) => m.status === 'scheduled').length})
+      </button>
+      <button class="pill-btn" data-status-filter="finished" type="button">
+        Завершённые ({allMatches.filter((m) => m.status !== 'scheduled').length})
+      </button>
+    </div>
+
+    <div class="league-group">
+      <button class="pill-btn active" data-league-filter="ALL" type="button">Все лиги</button>
+      {leagues.map((lg) => (
+        <button class="pill-btn" data-league-filter={lg.code} type="button">{lg.name}</button>
+      ))}
+    </div>
+  </section>
+
+  {allMatches.length === 0 ? (
+    <div class="empty-state">
+      Пока нет сгенерированных прогнозов. Запустите <code>npm run pipeline:generate -- --mock</code>.
+    </div>
+  ) : (
+    <section class="matches-grid" id="matches-grid">
+      {allMatches.map((match) => {
+        const isFinished = match.status !== 'scheduled';
+        const outcome = getOutcomeMeta(match.result?.outcome);
+        return (
+          <a
+            href={`/match/${match.slug}/`}
+            class="match-card"
+            data-status={isFinished ? 'finished' : 'scheduled'}
+            data-league={match.league.code}
+          >
+            <div class="card-top">
+              <span class="league-tag">{match.league.name}</span>
+              <span>{formatKickoffRu(match.kickoffUtc)}</span>
+            </div>
+
+            <div class="teams-row">
+              <div class="team-names">
+                <span>{match.home.name}</span>
+                <span>{match.away.name}</span>
+              </div>
+
+              {isFinished && match.result ? (
+                <div class="score-box">
+                  <span class="score-value">
+                    {match.result.homeScore}:{match.result.awayScore}
+                  </span>
+                  <span class={`badge ${outcome.className}`}>{outcome.label}</span>
+                </div>
+              ) : (
+                <span class="badge badge-pending">Скоро</span>
+              )}
+            </div>
+
+            <div class="prediction-strip">
+              <span class="prediction-label">{match.ai.label}</span>
+              <span class="prediction-meta">
+                {match.ai.odds ? <span>кэф {match.ai.odds.toFixed(2)}</span> : null}
+                <span class="prob-chip">{match.ai.probability}%</span>
+              </span>
+            </div>
+
+            <p class="card-summary">{match.ai.summary}</p>
+          </a>
+        );
+      })}
+    </section>
+  )}
+
+  <div class="empty-state" id="empty-filter-state" style="display: none;">
+    По выбранному фильтру матчей пока нет.
+  </div>
+
+  <script>
+    const statusButtons = document.querySelectorAll<HTMLButtonElement>('[data-status-filter]');
+    const leagueButtons = document.querySelectorAll<HTMLButtonElement>('[data-league-filter]');
+    const cards = document.querySelectorAll<HTMLElement>('.match-card');
+    const emptyState = document.getElementById('empty-filter-state');
+
+    let activeStatus = 'all';
+    let activeLeague = 'ALL';
+
+    function applyFilters() {
+      let visible = 0;
+      cards.forEach((card) => {
+        const st = card.dataset.status;
+        const lg = card.dataset.league;
+        const matchStatus = activeStatus === 'all' || st === activeStatus;
+        const matchLeague = activeLeague === 'ALL' || lg === activeLeague;
+        const show = matchStatus && matchLeague;
+        card.style.display = show ? 'flex' : 'none';
+        if (show) visible += 1;
+      });
+      if (emptyState) {
+        emptyState.style.display = visible === 0 && cards.length > 0 ? 'block' : 'none';
+      }
+    }
+
+    statusButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeStatus = btn.dataset.statusFilter || 'all';
+        statusButtons.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
+    });
+
+    leagueButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeLeague = btn.dataset.leagueFilter || 'ALL';
+        leagueButtons.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
+    });
+  </script>
+</Layout>

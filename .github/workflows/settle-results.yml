@@ -1,0 +1,40 @@
+name: Settle Finished Match Results
+
+on:
+  schedule:
+    # Каждые 4 часа проверяем завершившиеся матчи и обновляем счёт + бейдж
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  settle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Settle results
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: npm run pipeline:settle
+
+      - name: Commit and push settled results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/matches/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): settle match results"
+            git push
+          else
+            echo "No results updated."
+          fi

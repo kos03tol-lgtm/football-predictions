@@ -1,0 +1,174 @@
+{
+  "slug": "2026-12-26-fulham-fc-vs-brighton-hove-albion-fc",
+  "source": "football-data",
+  "externalId": "560708",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T15:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "standing": {
+      "position": 17,
+      "points": 13,
+      "played": 16,
+      "won": 2,
+      "draw": 7,
+      "lost": 7,
+      "goalsFor": 15,
+      "goalsAgainst": 23
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Bournemouth",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "Tottenham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Everton",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Brentford",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Leeds United",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Brighton & Hove Albion FC",
+    "shortName": "Brighton Hove",
+    "standing": {
+      "position": 3,
+      "points": 30,
+      "played": 16,
+      "won": 9,
+      "draw": 3,
+      "lost": 4,
+      "goalsFor": 32,
+      "goalsAgainst": 11
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Newcastle",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Bournemouth",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Nottingham",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Everton",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Ipswich Town",
+        "score": "4:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-01-24",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-08-16",
+      "homeTeam": "Brighton Hove",
+      "awayTeam": "Fulham",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-03-08",
+      "homeTeam": "Brighton Hove",
+      "awayTeam": "Fulham",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-12-05",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-03-02",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 3,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Брайтон находится в отличной форме и занимает высокое 3-е место, тогда как Фулхэм борется за выживание и переживает серию неудач. Несмотря на домашнее поле, Фулхэм вряд ли сможет противостоять атаке Брайтона, который забил 32 гола в 16 матчах.",
+    "formAnalysis": "Фулхэм в последних 5 матчах одержал 0 побед (2 ничьи, 3 поражения) и пропустил 10 голов, что свидетельствует о слабой обороне. Брайтон за тот же период имеет 2 победы, 2 ничьи и 1 поражение, причём в последних двух турах разгромил Эвертон (2:1) и Ипсвич (4:0). В таблице разрыв огромен: Брайтон на 3-м месте с 30 очками, Фулхэм на 17-м с 13 очками. Брайтон демонстрирует стабильность и эффективность в атаке, а Фулхэм никак не может найти игру.",
+    "injuriesAndContext": "Данных о травмах нет, поэтому сосредоточимся на турнирном контексте. Фулхэм играет дома, но это не даёт ему явного преимущества, учитывая разницу в классе и мотивации: Брайтон борется за высокие места, а Фулхэм — за выживание. Психологическое преимущество на стороне гостей.",
+    "trends": [
+      "Фулхэм не выигрывает в последних 5 матчах (2 ничьи, 3 поражения)",
+      "Брайтон забил 6 голов в последних двух матчах и не пропустил",
+      "В личных встречах Фулхэм выиграл 3 из последних 5 дома, но сейчас форма не та"
+    ],
+    "market": "2",
+    "label": "Победа Брайтона",
+    "probability": 65,
+    "odds": null,
+    "reasoning": "Брайтон значительно превосходит Фулхэм по всем показателям: место в таблице, форма, разница мячей. Фулхэм в кризисе и не может победить уже 5 матчей, а Брайтон набрал ход и уверенно побеждает. Несмотря на домашнее поле, класс гостей должен сказаться."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:15.482Z",
+  "updatedAt": "2026-12-25T15:52:15.482Z"
+}

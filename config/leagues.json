@@ -1,0 +1,21 @@
+{
+  "footballDataLeagues": [
+    { "code": "PL", "name": "АПЛ", "country": "Англия", "priority": 1 },
+    { "code": "PD", "name": "Ла Лига", "country": "Испания", "priority": 2 },
+    { "code": "SA", "name": "Серия А", "country": "Италия", "priority": 3 },
+    { "code": "BL1", "name": "Бундеслига", "country": "Германия", "priority": 4 },
+    { "code": "FL1", "name": "Лига 1", "country": "Франция", "priority": 5 },
+    { "code": "CL", "name": "Лига Чемпионов", "country": "Европа", "priority": 1 }
+  ],
+  "apiFootballLeagues": [
+    { "id": 235, "code": "RPL", "name": "РПЛ", "country": "Россия", "priority": 1 }
+  ],
+  "topTeamsKeywords": [
+    "Arsenal", "Liverpool", "Manchester City", "Chelsea", "Manchester United", "Tottenham",
+    "Real Madrid", "Barcelona", "Atletico",
+    "Inter", "Milan", "Juventus", "Napoli",
+    "Bayern", "Dortmund", "Leverkusen",
+    "PSG", "Paris Saint-Germain",
+    "Zenit", "Spartak", "CSKA", "Krasnodar", "Dynamo", "Lokomotiv"
+  ]
+}

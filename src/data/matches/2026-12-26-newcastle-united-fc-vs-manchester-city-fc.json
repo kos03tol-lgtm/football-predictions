@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-26-newcastle-united-fc-vs-manchester-city-fc",
+  "source": "football-data",
+  "externalId": "560707",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-26T20:00:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "standing": {
+      "position": 8,
+      "points": 25,
+      "played": 16,
+      "won": 7,
+      "draw": 4,
+      "lost": 5,
+      "goalsFor": 25,
+      "goalsAgainst": 21
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Brighton Hove",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Man United",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Sunderland",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Ipswich Town",
+        "score": "3:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Brentford",
+        "score": "4:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Manchester City FC",
+    "shortName": "Man City",
+    "standing": {
+      "position": 2,
+      "points": 31,
+      "played": 16,
+      "won": 9,
+      "draw": 4,
+      "lost": 3,
+      "goalsFor": 32,
+      "goalsAgainst": 21
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Leeds United",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Brentford",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-08",
+        "opponent": "Barça",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Chelsea",
+        "score": "3:3",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Hull City",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-02-21",
+      "homeTeam": "Man City",
+      "awayTeam": "Newcastle",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-11-22",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Man City",
+      "homeScore": 2,
+      "awayScore": 1
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Ньюкасл в отличной форме (4 победы в 5 матчах) и играет дома, но Ман Сити выше в таблице и опасен в атаке. Ожидается упорный матч с шансами на голы от обеих команд.",
+    "formAnalysis": "Ньюкасл набрал 12 очков из 15 в последних 5 турах, забив 10 мячей, и занимает 8-е место с 25 очками. Ман Сити также стабилен: 2 победы и 2 ничьи в последних 5 матчах АПЛ, но с учётом ЛЧ была неудача с «Барсой». Гости имеют преимущество в таблице (2-е место, 31 очко) и забили больше (32 против 25), однако оборона обеих команд пропускает регулярно.",
+    "injuriesAndContext": "Данных о травмах нет, поэтому состав обеих команд близок к оптимальному. Домашнее поле даёт Ньюкаслу дополнительный импульс, а Ман Сити мотивирован сократить отставание от лидера. Личные встречи равны (по одной победе), что подчёркивает непредсказуемость.",
+    "trends": [
+      "Ньюкасл выиграл 4 из 5 последних матчей",
+      "Ман Сити пропускает в 4 из 5 последних игр",
+      "В личных встречах обе команды забивали в обоих матчах"
+    ],
+    "market": "BTTS_YES",
+    "label": "Обе забьют — да",
+    "probability": 64,
+    "odds": null,
+    "reasoning": "Обе команды в хорошей атакующей форме и регулярно забивают, а оборона не отличается надёжностью. Личные встречи подтверждают, что голы от обеих сторон вероятны. Ставка на «обе забьют» выглядит оптимальной при отсутствии явного фаворита."
+  },
+  "result": null,
+  "generatedAt": "2026-12-25T15:52:24.046Z",
+  "updatedAt": "2026-12-25T15:52:24.046Z"
+}
