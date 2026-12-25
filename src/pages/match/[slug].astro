@@ -5,7 +5,7 @@ import {
   formatKickoffRu,
   formatShortDateRu,
   getAllMatches,
-  getOutcomeMeta,
+  getStatusMeta,
   withBase,
 } from '../../lib/matches';
 import type { MatchRecord } from '../../lib/types';
@@ -24,7 +24,7 @@ interface Props {
 
 const { match } = Astro.props;
 const isFinished = match.status !== 'scheduled';
-const outcome = getOutcomeMeta(match.result?.outcome);
+const statusMeta = getStatusMeta(match.status);
 const title = `${match.home.name} — ${match.away.name}: прогноз (${match.league.name})`;
 ---
 
@@ -45,7 +45,7 @@ const title = `${match.home.name} — ${match.away.name}: прогноз (${matc
             <div class="scoreboard-score">
               {match.result.homeScore} : {match.result.awayScore}
             </div>
-            <span class={`badge ${outcome.className}`}>Прогноз: {outcome.label}</span>
+            <span class={`badge ${statusMeta.className}`}>Матч {statusMeta.label.toLowerCase()}</span>
           </>
         ) : (
           <>

@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import {
   formatKickoffRu,
   getAllMatches,
-  getOutcomeMeta,
   getSortedMatchesForHome,
+  getStatusMeta,
   getUniqueLeagues,
   withBase,
 } from '../lib/matches';
@@ -16,7 +16,7 @@ const leagues = getUniqueLeagues(allMatches);
 <Layout title="Прогнозы на футбол — РПЛ и топ-лиги Европы">
   <section class="hero">
     <h1>Прогнозы на футбол</h1>
-    <p>Ежедневные разборы матчей РПЛ и топ-лиг Европы с проверкой итогов после финального свистка.</p>
+    <p>Ежедневные разборы матчей, форма команд, тренды и прогнозы на топ-лиги Европы и РПЛ.</p>
   </section>
 
   <section class="controls" aria-label="Фильтры матчей">
@@ -46,7 +46,7 @@ const leagues = getUniqueLeagues(allMatches);
     <section class="matches-grid" id="matches-grid">
       {allMatches.map((match) => {
         const isFinished = match.status !== 'scheduled';
-        const outcome = getOutcomeMeta(match.result?.outcome);
+        const statusMeta = getStatusMeta(match.status);
         return (
           <a
             href={withBase(`match/${match.slug}/`)}
@@ -70,7 +70,7 @@ const leagues = getUniqueLeagues(allMatches);
                   <span class="score-value">
                     {match.result.homeScore}:{match.result.awayScore}
                   </span>
-                  <span class={`badge ${outcome.className}`}>{outcome.label}</span>
+                  <span class={`badge ${statusMeta.className}`}>{statusMeta.label}</span>
                 </div>
               ) : (
                 <span class="badge badge-pending">Скоро</span>

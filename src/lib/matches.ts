@@ -57,6 +57,22 @@ export function formatShortDateRu(ymd: string): string {
   }).format(d);
 }
 
+export function getStatusMeta(status?: string | null): {
+  label: string;
+  className: string;
+} {
+  switch (status) {
+    case 'finished':
+      return { label: 'Завершён', className: 'badge-pending' };
+    case 'postponed':
+      return { label: 'Перенесён', className: 'badge-void' };
+    case 'cancelled':
+      return { label: 'Отменён', className: 'badge-void' };
+    default:
+      return { label: 'Скоро', className: 'badge-pending' };
+  }
+}
+
 export function getOutcomeMeta(outcome?: PredictionOutcome | null): {
   label: string;
   className: string;
