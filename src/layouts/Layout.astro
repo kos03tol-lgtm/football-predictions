@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { withBase } from '../lib/matches';
 
 interface Props {
   title: string;
@@ -20,7 +21,7 @@ const { title, description = 'Ежедневные футбольные прог
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a href="/" class="brand">
+        <a href={withBase()} class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
           <span>Прогнозы на футбол</span>
         </a>

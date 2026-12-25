@@ -6,6 +6,7 @@ import {
   formatShortDateRu,
   getAllMatches,
   getOutcomeMeta,
+  withBase,
 } from '../../lib/matches';
 import type { MatchRecord } from '../../lib/types';
 
@@ -28,7 +29,7 @@ const title = `${match.home.name} — ${match.away.name}: прогноз (${matc
 ---
 
 <Layout title={title} description={match.ai.summary}>
-  <a href="/" class="back-link">← Ко всем матчам</a>
+  <a href={withBase()} class="back-link">← Ко всем матчам</a>
 
   <section class="match-hero">
     <div class="match-hero-meta">

@@ -6,6 +6,7 @@ import {
   getOutcomeMeta,
   getSortedMatchesForHome,
   getUniqueLeagues,
+  withBase,
 } from '../lib/matches';
 
 const allMatches = getSortedMatchesForHome(getAllMatches());
@@ -48,7 +49,7 @@ const leagues = getUniqueLeagues(allMatches);
         const outcome = getOutcomeMeta(match.result?.outcome);
         return (
           <a
-            href={`/match/${match.slug}/`}
+            href={withBase(`match/${match.slug}/`)}
             class="match-card"
             data-status={isFinished ? 'finished' : 'scheduled'}
             data-league={match.league.code}

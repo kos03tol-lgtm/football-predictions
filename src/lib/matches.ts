@@ -78,3 +78,9 @@ export function formResultRu(res: 'W' | 'D' | 'L'): string {
   if (res === 'L') return 'П';
   return 'Н';
 }
+
+export function withBase(subpath = ''): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+  const clean = subpath.replace(/^\/+/, '');
+  return clean ? `${base}/${clean}` : `${base}/`;
+}
