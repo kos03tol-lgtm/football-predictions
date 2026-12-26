@@ -1,0 +1,167 @@
+{
+  "slug": "2026-12-27-manchester-united-fc-vs-nottingham-forest-fc",
+  "source": "football-data",
+  "externalId": "560703",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-27T16:30:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "standing": {
+      "position": 20,
+      "points": 11,
+      "played": 16,
+      "won": 2,
+      "draw": 5,
+      "lost": 9,
+      "goalsFor": 21,
+      "goalsAgainst": 35
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Newcastle",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Coventry City",
+        "score": "3:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-08",
+        "opponent": "RB Leipzig",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Crystal Palace",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Arsenal",
+        "score": "2:3",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "standing": {
+      "position": 13,
+      "points": 18,
+      "played": 16,
+      "won": 4,
+      "draw": 6,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 21
+    },
+    "last5": [
+      {
+        "date": "2026-11-27",
+        "opponent": "Chelsea",
+        "score": "3:2",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Hull City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Brighton Hove",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Sunderland",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Everton",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-05-17",
+      "homeTeam": "Man United",
+      "awayTeam": "Nottingham",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-11-01",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Man United",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-04-01",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Man United",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-12-07",
+      "homeTeam": "Man United",
+      "awayTeam": "Nottingham",
+      "homeScore": 2,
+      "awayScore": 3
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Манчестер Юнайтед находится в глубоком кризисе и ведёт борьбу за выживание, занимая последнее место в таблице. Ноттингем Форест, напротив, демонстрирует стабильную игру и имеет хорошие шансы набрать очки на «Олд Траффорд».",
+    "formAnalysis": "Хозяева проиграли три из последних пяти матчей, включая поражения от «Арсенала» и «Кристал Пэлас», и имеют всего 11 очков после 16 туров. Гости не проигрывают уже пять матчей подряд (две победы и три ничьи), демонстрируя организованную оборону и характер. Разница в турнирном положении и текущей форме явно в пользу «Ноттингема».",
+    "injuriesAndContext": "Данных о травмах нет, но новостной фон вокруг «Манчестер Юнайтед» крайне негативный: эксперты и бывшие игроки говорят о необходимости признать борьбу за выживание. Домашнее поле может оказать давление на хозяев, а турнирная мотивация гостей выше, поскольку они могут оторваться от опасной зоны.",
+    "trends": [
+      "Манчестер Юнайтед проиграл 3 из последних 5 матчей",
+      "Ноттингем Форест не проигрывает 5 матчей подряд",
+      "В 3 из 4 последних личных встреч обе команды забивали"
+    ],
+    "market": "X2",
+    "label": "Непоражение Ноттингема (X2)",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Ноттингем находится в лучшей форме и имеет более высокое турнирное положение, а «Манчестер Юнайтед» испытывает серьёзные игровые и психологические проблемы. Ставка на непоражение гостей выглядит надёжной, учитывая их беспроигрышную серию и слабую игру хозяев в обороне."
+  },
+  "result": null,
+  "generatedAt": "2026-12-26T08:38:31.278Z",
+  "updatedAt": "2026-12-26T08:38:31.278Z"
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "2026-12-27-crystal-palace-fc-vs-arsenal-fc",
+  "source": "football-data",
+  "externalId": "560704",
+  "apiFootballFixtureId": 1557529,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-27T19:00:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "standing": {
+      "position": 18,
+      "points": 12,
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "goalsFor": 22,
+      "goalsAgainst": 38
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Hull City",
+        "score": "2:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Chelsea",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Aston Villa",
+        "score": "3:3",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Man United",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Sunderland",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "H. Ahanor (Hamstring Injury)",
+      "B. Chilwell (Calf Injury)",
+      "C. Doucoure (Injury)",
+      "J. Larsen (Ankle Injury)",
+      "J. Mateta (Hamstring Injury)"
+    ]
+  },
+  "away": {
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "standing": {
+      "position": 1,
+      "points": 37,
+      "played": 16,
+      "won": 11,
+      "draw": 4,
+      "lost": 1,
+      "goalsFor": 28,
+      "goalsAgainst": 14
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Brentford",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Tottenham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Real Madrid",
+        "score": "2:4",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Bournemouth",
+        "score": "4:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Man United",
+        "score": "3:2",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "B. Saka (Thigh Injury)",
+      "J. Porter (Injury)"
+    ]
+  },
+  "h2h": [
+    {
+      "date": "2026-05-24",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-10-26",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-04-23",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-12-21",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 5
+    }
+  ],
+  "odds": {
+    "home": 6.5,
+    "draw": 4.6,
+    "away": 1.4,
+    "over25": 3.5,
+    "under25": 1.29,
+    "bttsYes": 3.75,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Арсенал — явный фаворит в матче с аутсайдером «Кристал Пэлас», который борется за выживание. «Пэлас» испытывает серьёзные кадровые проблемы в атаке, что снижает их шансы даже на гол. Ожидается уверенная победа гостей, вероятно, с минимальным количеством пропущенных мячей.",
+    "formAnalysis": "«Кристал Пэлас» находится на 18-м месте с 12 очками после 16 туров и показывает нестабильную игру: в последних пяти матчах — две ничьи, два поражения и одна победа. «Арсенал» лидирует в таблице с 37 очками, имея в активе 11 побед и лишь одно поражение. Гости в последних пяти турах АПЛ одержали две победы и дважды сыграли вничью, а единственное поражение потерпели от «Реала» в Лиге чемпионов. Разница в классе и турнирном положении очевидна.",
+    "injuriesAndContext": "У «Кристал Пэлас» отсутствуют ключевые игроки атаки — Матета и Ларсен, а также ряд полузащитников и защитников, что ослабляет состав. У «Арсенала» травмирован Сака, но глубина состава позволяет компенсировать потерю. Новостной контекст упоминает интерес «Арсенала» к Винисиусу-младшему, но это не влияет на текущий матч. Домашнее поле «Пэлас» не даёт значительного преимущества, учитывая разницу в мотивации: хозяева борются за выживание, но гости стремятся удержать лидерство.",
+    "trends": [
+      "«Арсенал» выиграл 3 из 4 последних личных встреч с «Кристал Пэлас»",
+      "«Кристал Пэлас» пропускает в среднем более 2 мячей за игру в последних 5 матчах",
+      "«Арсенал» забивает минимум 2 гола в 3 из последних 5 игр АПЛ"
+    ],
+    "market": "2",
+    "label": "Победа Арсенала",
+    "probability": 75,
+    "odds": 1.4,
+    "reasoning": "«Арсенал» значительно превосходит «Кристал Пэлас» по всем показателям: турнирное положение, форма, состав. Хозяева испытывают проблемы с завершением атак из-за травм ключевых форвардов. Коэффициент 1.4 на победу гостей выглядит оправданным, вероятность победы «Арсенала» оценивается в 75%."
+  },
+  "result": null,
+  "generatedAt": "2026-12-26T08:38:35.779Z",
+  "updatedAt": "2026-12-26T08:38:35.779Z"
+}
