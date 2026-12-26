@@ -2,6 +2,7 @@ import { loadEnv, readAllMatches, sleep, writeMatch } from './utils.mjs';
 import { evaluatePrediction } from './evaluator.mjs';
 import { getFootballDataMatchResult } from './providers/footballData.mjs';
 import { getApiFootballMatchResult } from './providers/apiFootball.mjs';
+import { getEspnMatchResult } from './providers/espn.mjs';
 
 loadEnv();
 
@@ -49,6 +50,9 @@ async function run() {
       } else if (m.source === 'api-football' && apiFootballKey) {
         await sleep(300);
         fetched = await getApiFootballMatchResult(m.externalId, apiFootballKey);
+      } else if (m.source === 'espn') {
+        await sleep(250);
+        fetched = await getEspnMatchResult(m.externalId, m.kickoffUtc, m.espnLeagueSlug || 'rus.1');
       }
 
       if (!fetched || fetched.status === 'scheduled') {

@@ -78,10 +78,17 @@ export interface MatchResult {
   settledAt: string;
 }
 
+export interface NewsContextItem {
+  source: string;
+  title: string;
+  snippet: string;
+}
+
 export interface MatchRecord {
   slug: string;
-  source: 'football-data' | 'api-football' | 'mock';
+  source: 'football-data' | 'api-football' | 'espn' | 'mock';
   externalId: string;
+  espnLeagueSlug?: string | null;
   apiFootballFixtureId?: number | null;
   league: {
     code: string;

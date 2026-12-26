@@ -13,6 +13,8 @@ import {
   enrichTopMatchesWithApiFootball,
   fetchApiFootballLeagueMatches,
 } from './providers/apiFootball.mjs';
+import { fetchEspnLeagueMatches } from './providers/espn.mjs';
+import { fetchFootballRssItems, findMatchNewsContext } from './providers/rssContext.mjs';
 import { generatePredictionWithDeepSeek } from './deepseek.mjs';
 import { buildMockMatches } from './mockData.mjs';
 
@@ -47,15 +49,11 @@ async function run() {
     console.error('[generate] ERROR: DEEPSEEK_API_KEY is not set. Use --mock for local testing without keys.');
     process.exit(1);
   }
-  if (!footballDataKey && !apiFootballKey) {
-    console.error('[generate] ERROR: Set FOOTBALL_DATA_API_KEY and/or API_FOOTBALL_KEY (or use --mock).');
-    process.exit(1);
-  }
 
   const leaguesConfig = loadLeaguesConfig();
   console.log(`[generate] Fetching matches for ${targetDate}...`);
 
-  const [fdMatches, afMatches] = await Promise.all([
+  const [fdMatches, afMatches, espnMatches, rssItems] = await Promise.all([
     fetchFootballDataMatches({
       dateYmd: targetDate,
       leaguesConfig,
@@ -68,10 +66,27 @@ async function run() {
       apiKey: apiFootballKey,
       maxMatches: Math.max(4, Math.floor(maxMatches / 2)),
     }),
+    fetchEspnLeagueMatches({
+      dateYmd: targetDate,
+      leaguesConfig,
+      maxMatches: Math.max(4, Math.floor(maxMatches / 2)),
+    }),
+    fetchFootballRssItems(),
   ]);
 
-  let combined = [...afMatches, ...fdMatches].slice(0, maxMatches);
-  console.log(`[generate] Found ${combined.length} matches (API-Football: ${afMatches.length}, football-data: ${fdMatches.length}).`);
+  // Deduplicate by slug (prefer API-Football if paid/active, else free ESPN for RPL)
+  const seenSlugs = new Set();
+  let combined = [];
+  for (const m of [...afMatches, ...espnMatches, ...fdMatches]) {
+    if (seenSlugs.has(m.slug)) continue;
+    seenSlugs.add(m.slug);
+    combined.push(m);
+  }
+  combined = combined.slice(0, maxMatches);
+
+  console.log(
+    `[generate] Found ${combined.length} matches (API-Football: ${afMatches.length}, ESPN: ${espnMatches.length}, football-data: ${fdMatches.length}; RSS items loaded: ${rssItems.length}).`,
+  );
 
   if (apiFootballKey && fdMatches.length > 0) {
     console.log(`[generate] Enriching up to ${maxTopEnrichments} top European matches via API-Football (injuries + odds)...`);
@@ -95,12 +110,19 @@ async function run() {
     }
 
     try {
+      const newsContext = findMatchNewsContext(match, rssItems, 4);
+      if (newsContext.length > 0) {
+        console.log(`  + attached ${newsContext.length} RSS context item(s) for ${match.home.shortName || match.home.name} vs ${match.away.shortName || match.away.name}`);
+      }
       console.log(`  * DeepSeek analyzing: ${match.league.name} | ${match.home.name} vs ${match.away.name}`);
-      const ai = await generatePredictionWithDeepSeek(match, {
-        apiKey: deepseekKey,
-        model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
-        baseUrl: process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com',
-      });
+      const ai = await generatePredictionWithDeepSeek(
+        { ...match, newsContext },
+        {
+          apiKey: deepseekKey,
+          model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
+          baseUrl: process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com',
+        },
+      );
 
       const nowIso = new Date().toISOString();
       const record = {

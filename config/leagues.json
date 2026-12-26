@@ -7,6 +7,9 @@
     { "code": "FL1", "name": "Лига 1", "country": "Франция", "priority": 5 },
     { "code": "CL", "name": "Лига Чемпионов", "country": "Европа", "priority": 1 }
   ],
+  "espnLeagues": [
+    { "slug": "rus.1", "code": "RPL", "name": "РПЛ", "country": "Россия", "priority": 1 }
+  ],
   "apiFootballLeagues": [
     { "id": 235, "code": "RPL", "name": "РПЛ", "country": "Россия", "priority": 1 }
   ],
@@ -16,6 +19,6 @@
     "Inter", "Milan", "Juventus", "Napoli",
     "Bayern", "Dortmund", "Leverkusen",
     "PSG", "Paris Saint-Germain",
-    "Zenit", "Spartak", "CSKA", "Krasnodar", "Dynamo", "Lokomotiv"
+    "Zenit", "Spartak", "CSKA", "Krasnodar", "Dynamo", "Dinamo", "Lokomotiv"
   ]
 }
