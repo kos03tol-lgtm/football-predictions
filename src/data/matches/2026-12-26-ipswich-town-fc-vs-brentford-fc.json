@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2026-12-26T15:00:00Z",
   "isTopMatch": false,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Ipswich Town FC",
     "shortName": "Ipswich Town",
@@ -147,7 +147,12 @@
     "odds": null,
     "reasoning": "Брентфорд значительно превосходит Ипсвич по всем показателям: турнирное положение, форма, история личных встреч. Ипсвич демонстрирует слабую оборону (35 пропущенных мячей) и низкую результативность. Победа гостей — наиболее вероятный исход."
   },
-  "result": null,
+  "result": {
+    "homeScore": 0,
+    "awayScore": 0,
+    "outcome": "miss",
+    "settledAt": "2026-12-26T20:20:10.273Z"
+  },
   "generatedAt": "2026-12-25T15:52:12.229Z",
-  "updatedAt": "2026-12-25T15:52:12.229Z"
+  "updatedAt": "2026-12-26T20:20:10.273Z"
 }
