@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2026-12-26T12:30:00Z",
   "isTopMatch": false,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Aston Villa FC",
     "shortName": "Aston Villa",
@@ -168,7 +168,12 @@
     "odds": null,
     "reasoning": "Leeds United обладает самой надёжной обороной в лиге, а Aston Villa в последних матчах часто играет результативно, но против топ-обороны будет сложнее. Личные встречи последних лет в основном низовые, и обе команды мотивированы не проиграть в плотной турнирной борьбе. Тотал меньше 2.5 выглядит наиболее вероятным исходом."
   },
-  "result": null,
+  "result": {
+    "homeScore": 2,
+    "awayScore": 0,
+    "outcome": "hit",
+    "settledAt": "2026-12-26T16:23:30.850Z"
+  },
   "generatedAt": "2026-12-25T15:52:06.116Z",
-  "updatedAt": "2026-12-25T15:52:06.116Z"
+  "updatedAt": "2026-12-26T16:23:30.850Z"
 }
