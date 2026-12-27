@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2026-12-26T20:00:00Z",
   "isTopMatch": true,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Newcastle United FC",
     "shortName": "Newcastle",
@@ -147,7 +147,12 @@
     "odds": null,
     "reasoning": "Обе команды в хорошей атакующей форме и регулярно забивают, а оборона не отличается надёжностью. Личные встречи подтверждают, что голы от обеих сторон вероятны. Ставка на «обе забьют» выглядит оптимальной при отсутствии явного фаворита."
   },
-  "result": null,
+  "result": {
+    "homeScore": 1,
+    "awayScore": 2,
+    "outcome": "hit",
+    "settledAt": "2026-12-27T00:27:42.289Z"
+  },
   "generatedAt": "2026-12-25T15:52:24.046Z",
-  "updatedAt": "2026-12-25T15:52:24.046Z"
+  "updatedAt": "2026-12-27T00:27:42.289Z"
 }
