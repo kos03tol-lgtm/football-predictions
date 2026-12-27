@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2026-12-27T16:30:00Z",
   "isTopMatch": true,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Manchester United FC",
     "shortName": "Man United",
@@ -161,7 +161,12 @@
     "odds": null,
     "reasoning": "Ноттингем находится в лучшей форме и имеет более высокое турнирное положение, а «Манчестер Юнайтед» испытывает серьёзные игровые и психологические проблемы. Ставка на непоражение гостей выглядит надёжной, учитывая их беспроигрышную серию и слабую игру хозяев в обороне."
   },
-  "result": null,
+  "result": {
+    "homeScore": 2,
+    "awayScore": 0,
+    "outcome": "miss",
+    "settledAt": "2026-12-27T20:20:09.080Z"
+  },
   "generatedAt": "2026-12-26T08:38:31.278Z",
-  "updatedAt": "2026-12-26T08:38:31.278Z"
+  "updatedAt": "2026-12-27T20:20:09.080Z"
 }
