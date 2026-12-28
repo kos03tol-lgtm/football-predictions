@@ -1,0 +1,168 @@
+{
+  "slug": "2026-12-29-hull-city-afc-vs-leeds-united-fc",
+  "source": "football-data",
+  "externalId": "560716",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-29T19:30:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "standing": {
+      "position": 9,
+      "points": 25,
+      "played": 17,
+      "won": 6,
+      "draw": 7,
+      "lost": 4,
+      "goalsFor": 23,
+      "goalsAgainst": 17
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Nottingham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Bournemouth",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Tottenham",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Man City",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Liverpool",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "standing": {
+      "position": 6,
+      "points": 27,
+      "played": 17,
+      "won": 7,
+      "draw": 6,
+      "lost": 4,
+      "goalsFor": 22,
+      "goalsAgainst": 14
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Man City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Ipswich Town",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Liverpool",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Fulham",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Aston Villa",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2025-01-04",
+      "homeTeam": "Hull City",
+      "awayTeam": "Leeds United",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "date": "2024-08-31",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Hull City",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-04-01",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Hull City",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "date": "2023-09-20",
+      "homeTeam": "Hull City",
+      "awayTeam": "Leeds United",
+      "homeScore": 0,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Матч двух команд из верхней половины таблицы с близкими показателями: Leeds чуть выше в таблице и надёжнее в обороне, но Hull дома выглядит крепко и уже отбирал очки у топ-клубов. Ожидается плотная борьба с небольшим количеством голевых моментов, где ничья или минимальный перевес одной из сторон — наиболее вероятный сценарий.",
+    "formAnalysis": "Hull в последних пяти матчах набрал 8 очков (2 победы, 2 ничьи, 1 поражение), причём дома обыграл Tottenham 2:0 и сыграл вничью с Liverpool 1:1, демонстрируя характер и организованность. Leeds также набрал 7 очков в последних пяти (2 победы, 1 ничья, 2 поражения), но его форма нестабильна: разгромная победа над Fulham 3:0 соседствует с сухими поражениями от Man City и Aston Villa. В таблице Leeds шестой с 27 очками, Hull девятый с 25 — разрыв минимален, а оборонительные показатели гостей чуть лучше (14 пропущенных против 17).",
+    "injuriesAndContext": "Данных о травмах нет, поэтому ключевым фактором становится турнирная мотивация: обе команды борются за места в еврокубковой зоне, и очная встреча может решить плотную группу. Свежие новости указывают на эмоциональный фон: Hull добился ничьей с Liverpool в спорном эпизоде с судейством, а Leeds переживает болезненное поражение от Aston Villa с курьёзным автоголом, что может сказаться на психологическом состоянии гостей. Домашнее поле даёт Hull дополнительное преимущество в такой плотной игре.",
+    "trends": [
+      "Hull не проигрывает дома в последних трёх матчах АПЛ (2 победы, 1 ничья)",
+      "Leeds в последних пяти матчах дважды не забил и дважды пропустил по 2+ мяча",
+      "В личных встречах последних лет преобладают результативные матчи, но последняя игра на поле Hull завершилась 3:3",
+      "Обе команды имеют близкие показатели пропущенных мячей (17 и 14), что говорит о средней результативности их игр"
+    ],
+    "market": "1X",
+    "label": "Непоражение хозяев (1X)",
+    "probability": 62,
+    "odds": null,
+    "reasoning": "Hull дома в текущем сезоне выглядит устойчиво: обыграл Tottenham и отобрал очки у Liverpool, а Leeds нестабилен на выезде и потерпел два сухих поражения в последних пяти матчах. При близости турнирных позиций и отсутствии явного фаворита ставка на непоражение хозяев выглядит наиболее сбалансированной, учитывая домашний фактор и психологический подъём после ничьей с Liverpool."
+  },
+  "result": null,
+  "generatedAt": "2026-12-28T08:56:22.730Z",
+  "updatedAt": "2026-12-28T08:56:22.730Z"
+}
