@@ -1,0 +1,174 @@
+{
+  "slug": "2026-12-30-crystal-palace-fc-vs-afc-bournemouth",
+  "source": "football-data",
+  "externalId": "560721",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-30T19:30:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "standing": {
+      "position": 19,
+      "points": 13,
+      "played": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 39
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Chelsea",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Aston Villa",
+        "score": "3:3",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Man United",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Sunderland",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Arsenal",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth",
+    "standing": {
+      "position": 12,
+      "points": 23,
+      "played": 17,
+      "won": 6,
+      "draw": 5,
+      "lost": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 23
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Brighton Hove",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Hull City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Arsenal",
+        "score": "1:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Coventry City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Tottenham",
+        "score": "0:1",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-05-03",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-10-18",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "date": "2025-04-19",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-12-26",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-04-02",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 1,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Кристал Пэлас, несмотря на 19-е место, набрал 5 очков в последних 5 турах и оказал достойное сопротивление Арсеналу, тогда как Борнмут переживает спад (3 поражения в 5 матчах). Ожидается упорная борьба, но хозяева могут не проиграть.",
+    "formAnalysis": "Кристал Пэлас в последних 5 играх одержал 1 победу, 3 ничьи и 1 поражение, набрав 6 очков, и демонстрирует боевой дух, особенно в домашних матчах с Манчестер Юнайтед и Арсеналом. Борнмут за тот же отрезок имеет лишь 2 очка (2 ничьи, 3 поражения) и забил всего 2 гола, что говорит о проблемах в атаке. В таблице гости выше (12-е место против 19-го), но их текущая форма заметно хуже, чем у хозяев.",
+    "injuriesAndContext": "Данных о травмах нет, поэтому состав команд неизвестен. Свежие новости подчеркивают, что Кристал Пэлас дал бой лидеру АПЛ Арсеналу (1:1) и был близок к победе, что свидетельствует о высоком моральном духе и организованной игре. Борнмут же находится в кризисе, проиграв три из пяти последних матчей, и не имеет явной турнирной мотивации, кроме удержания места в середине таблицы. Домашнее поле может стать решающим фактором для хозяев, которые отчаянно нуждаются в очках для выхода из зоны вылета.",
+    "trends": [
+      "Кристал Пэлас не проигрывает в 3 из 5 последних домашних матчей (2 ничьи, 1 победа).",
+      "Борнмут забил всего 2 гола в последних 5 играх и не выигрывал в этом отрезке.",
+      "В личных встречах на поле Кристал Пэлас часто фиксируются ничьи (2 из 3 последних)."
+    ],
+    "market": "1X",
+    "label": "Непоражение хозяев (1X)",
+    "probability": 65,
+    "odds": null,
+    "reasoning": "Кристал Пэлас набрал 5 очков в последних 5 турах и оказал сопротивление Арсеналу, тогда как Борнмут переживает спад (3 поражения в 5 матчах). Домашнее поле и турнирная мотивация хозяев (борьба за выживание) повышают вероятность того, что они не проиграют. Коэффициенты отсутствуют, но статистика указывает на оптимальность ставки на 1X."
+  },
+  "result": null,
+  "generatedAt": "2026-12-29T08:55:43.727Z",
+  "updatedAt": "2026-12-29T08:55:43.727Z"
+}

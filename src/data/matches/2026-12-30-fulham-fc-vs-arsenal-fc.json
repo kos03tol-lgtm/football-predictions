@@ -1,0 +1,155 @@
+{
+  "slug": "2026-12-30-fulham-fc-vs-arsenal-fc",
+  "source": "football-data",
+  "externalId": "560712",
+  "apiFootballFixtureId": 1557541,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-30T19:30:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "standing": {
+      "position": 18,
+      "points": 13,
+      "played": 17,
+      "won": 2,
+      "draw": 7,
+      "lost": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 27
+    },
+    "last5": [
+      {
+        "date": "2026-12-03",
+        "opponent": "Tottenham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Everton",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Brentford",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Leeds United",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Brighton Hove",
+        "score": "0:4",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "O. Bobb (Groin Injury)",
+      "J. King (Ankle Injury)",
+      "B. Lecomte (Achilles Tendon Injury)",
+      "R. Sessegnon (Hamstring Injury)"
+    ]
+  },
+  "away": {
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "standing": {
+      "position": 1,
+      "points": 38,
+      "played": 17,
+      "won": 11,
+      "draw": 5,
+      "lost": 1,
+      "goalsFor": 29,
+      "goalsAgainst": 15
+    },
+    "last5": [],
+    "injuries": [
+      "K. Arrizabalaga (Personal Reasons)",
+      "B. Saka (Thigh Injury)",
+      "J. Timber (Injury)"
+    ]
+  },
+  "h2h": [
+    {
+      "date": "2026-05-02",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Fulham",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-10-18",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-04-01",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Fulham",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-12-08",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2023-12-31",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "homeScore": 2,
+      "awayScore": 1
+    }
+  ],
+  "odds": {
+    "home": 6,
+    "draw": 4.2,
+    "away": 1.44,
+    "over25": 4,
+    "under25": 1.22,
+    "bttsYes": 4,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Арсенал — явный фаворит в матче с Фулхэмом, несмотря на потерю очков в последнем туре. Хозяева находятся в глубоком кризисе и имеют серьёзные кадровые проблемы.",
+    "formAnalysis": "Фулхэм занимает 18-е место с 13 очками и не выигрывает уже пять матчей подряд (2 ничьи, 3 поражения), причём в последних трёх турах пропустил 9 мячей, забив лишь один. Арсенал лидирует в таблице с 38 очками, имея всего одно поражение в 17 турах, и хотя в последнем матче сыграл вничью с Кристал Пэлас, в целом демонстрирует стабильную игру. Разница в классе и текущей форме огромна.",
+    "injuriesAndContext": "У Фулхэма отсутствуют четыре игрока основы, включая Бобба и Сессеньона, что ослабляет атаку и оборону. Арсенал также потерял Сака и Тимбера, но глубина состава позволяет компенсировать эти потери. Свежие новости указывают на трансферные дилеммы Арсенала и спорный гол в матче с Пэлас, но это не меняет турнирную мотивацию лидера, стремящегося увеличить отрыв. Домашнее поле Фулхэма не даёт им преимущества из-за слабой игры.",
+    "trends": [
+      "Фулхэм не выигрывает в 5 последних матчах АПЛ",
+      "Арсенал пропустил всего 15 мячей в 17 турах — лучшая оборона лиги",
+      "В личных встречах Арсенал выиграл 3 из последних 5 матчей с Фулхэмом"
+    ],
+    "market": "2",
+    "label": "Победа Арсенала",
+    "probability": 75,
+    "odds": 1.44,
+    "reasoning": "Арсенал значительно превосходит Фулхэм по всем показателям: турнирное положение, форма, состав. Хозяева в кризисе и не могут забить, а оборона Арсенала надёжна. Коэффициент 1.44 соответствует высокой вероятности победы гостей, и даже с учётом потерь Сака и Тимбера Арсенал остаётся явным фаворитом."
+  },
+  "result": null,
+  "generatedAt": "2026-12-29T08:55:37.886Z",
+  "updatedAt": "2026-12-29T08:55:37.886Z"
+}

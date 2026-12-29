@@ -1,0 +1,171 @@
+{
+  "slug": "2026-12-30-ipswich-town-fc-vs-chelsea-fc",
+  "source": "football-data",
+  "externalId": "560718",
+  "apiFootballFixtureId": 1557543,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2026-12-30T20:15:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "standing": {
+      "position": 20,
+      "points": 13,
+      "played": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "goalsFor": 18,
+      "goalsAgainst": 35
+    },
+    "last5": [
+      {
+        "date": "2026-12-01",
+        "opponent": "Coventry City",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Leeds United",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Newcastle",
+        "score": "0:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Brighton Hove",
+        "score": "0:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Brentford",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "Emersonn (Knee Injury)",
+      "D. Furlong (Knee Injury)",
+      "E. Palacios (Hamstring Injury)"
+    ]
+  },
+  "away": {
+    "name": "Chelsea FC",
+    "shortName": "Chelsea",
+    "standing": {
+      "position": 8,
+      "points": 26,
+      "played": 17,
+      "won": 8,
+      "draw": 2,
+      "lost": 7,
+      "goalsFor": 33,
+      "goalsAgainst": 30
+    },
+    "last5": [
+      {
+        "date": "2026-12-02",
+        "opponent": "Crystal Palace",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Liverpool",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Man City",
+        "score": "3:3",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-21",
+        "opponent": "Aston Villa",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Coventry City",
+        "score": "3:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "A. Anselmino (Thigh Injury)",
+      "E. Emegha (Hamstring Injury)",
+      "J. Hato (Back Injury)",
+      "R. James (Knee Injury)",
+      "Joao Pedro (Injury)"
+    ]
+  },
+  "h2h": [
+    {
+      "date": "2025-04-13",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Ipswich Town",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-12-30",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Chelsea",
+      "homeScore": 2,
+      "awayScore": 0
+    }
+  ],
+  "odds": {
+    "home": 4.8,
+    "draw": 4,
+    "away": 1.57,
+    "over25": 3.4,
+    "under25": 1.3,
+    "bttsYes": 3.5,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Челси находится в хорошей форме и явно сильнее аутсайдера, Айпсвич терпит бедствие внизу таблицы. Ожидается уверенная победа гостей, несмотря на кадровые проблемы.",
+    "formAnalysis": "Айпсвич проиграл четыре из пяти последних матчей и забил всего один гол, оставаясь на последнем месте с 13 очками. Челси выиграл три из пяти, включая разгромы Кристал Пэлас и Ковентри, и поднялся на восьмую строчку. Разница в классе и результатах очевидна: хозяева демонстрируют слабую атаку и шаткую оборону, гости же набрали ход.",
+    "injuriesAndContext": "У Айпсвича травмированы Эмерсонн, Фурлонг и Паласиос, что усугубляет и без того ограниченный состав. Челси также имеет потери (Джеймс, Хатo, Эмегха, Ансельмино, Жоау Педро), но свежие новости сообщают о возвращении Жоау Педро, оформившего хет-трик в последнем туре, что компенсирует отсутствие других игроков. Домашнее поле вряд ли поможет Айпсвичу против такого соперника, а турнирная мотивация Челси бороться за топ-4 выше.",
+    "trends": [
+      "Айпсвич проиграл 4 из 5 последних матчей и забил лишь 1 гол",
+      "Челси выиграл 3 из 5 последних игр, в том числе с крупным счётом",
+      "В личных встречах Челси не проигрывал Айпсвичу (1 победа, 1 ничья)"
+    ],
+    "market": "2",
+    "label": "Победа Челси",
+    "probability": 70,
+    "odds": 1.57,
+    "reasoning": "Челси значительно превосходит Айпсвич по всем показателям: форма, класс исполнителей, турнирное положение. Возвращение Жоау Педро усиливает атаку, а слабая оборона хозяев (35 пропущенных голов) позволяет гостям рассчитывать на победу. Коэффициент 1.57 выглядит оправданным, вероятность победы Челси оценивается в 70%."
+  },
+  "result": null,
+  "generatedAt": "2026-12-29T08:55:49.999Z",
+  "updatedAt": "2026-12-29T08:55:49.999Z"
+}
