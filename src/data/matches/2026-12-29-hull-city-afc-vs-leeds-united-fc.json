@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2026-12-29T19:30:00Z",
   "isTopMatch": false,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Hull City AFC",
     "shortName": "Hull City",
@@ -162,7 +162,12 @@
     "odds": null,
     "reasoning": "Hull дома в текущем сезоне выглядит устойчиво: обыграл Tottenham и отобрал очки у Liverpool, а Leeds нестабилен на выезде и потерпел два сухих поражения в последних пяти матчах. При близости турнирных позиций и отсутствии явного фаворита ставка на непоражение хозяев выглядит наиболее сбалансированной, учитывая домашний фактор и психологический подъём после ничьей с Liverpool."
   },
-  "result": null,
+  "result": {
+    "homeScore": 0,
+    "awayScore": 5,
+    "outcome": "miss",
+    "settledAt": "2026-12-30T00:30:11.241Z"
+  },
   "generatedAt": "2026-12-28T08:56:22.730Z",
-  "updatedAt": "2026-12-28T08:56:22.730Z"
+  "updatedAt": "2026-12-30T00:30:11.241Z"
 }
