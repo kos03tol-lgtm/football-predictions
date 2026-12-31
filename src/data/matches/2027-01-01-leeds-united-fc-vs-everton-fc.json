@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-01-leeds-united-fc-vs-everton-fc",
+  "source": "football-data",
+  "externalId": "560724",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2027-01-01T20:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "standing": {
+      "position": 5,
+      "points": 30,
+      "played": 18,
+      "won": 8,
+      "draw": 6,
+      "lost": 4,
+      "goalsFor": 27,
+      "goalsAgainst": 14
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Ipswich Town",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Liverpool",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Fulham",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Aston Villa",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-29",
+        "opponent": "Hull City",
+        "score": "5:0",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Everton FC",
+    "shortName": "Everton",
+    "standing": {
+      "position": 14,
+      "points": 19,
+      "played": 18,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "goalsFor": 18,
+      "goalsAgainst": 25
+    },
+    "last5": [
+      {
+        "date": "2026-12-06",
+        "opponent": "Fulham",
+        "score": "2:2",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Brighton Hove",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Nottingham",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Sunderland",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-29",
+        "opponent": "Man City",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-01-26",
+      "homeTeam": "Everton",
+      "awayTeam": "Leeds United",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-08-18",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Everton",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2023-02-18",
+      "homeTeam": "Everton",
+      "awayTeam": "Leeds United",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2022-08-30",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Everton",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2022-02-12",
+      "homeTeam": "Everton",
+      "awayTeam": "Leeds United",
+      "homeScore": 3,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "«Лидс» подходит к матчу в отличной форме и на подъёме после разгрома «Халл Сити» (5:0), тогда как «Эвертон» не побеждает уже пять туров. Хозяева заметно выше в таблице и имеют преимущество домашнего поля, что делает их фаворитами встречи.",
+    "formAnalysis": "«Лидс» занимает 5-е место с 30 очками и в последних пяти матчах одержал три победы, включая разгромы «Фулхэма» (3:0) и «Халл Сити» (5:0), при одном поражении от «Астон Виллы». «Эвертон» идёт 14-м с 19 очками и за пять туров набрал лишь два очка: три поражения и две ничьи, причём в атаке команда забила всего два мяча. Разница в классе и текущем тонусе явно в пользу хозяев, которые к тому же пропустили лишь 14 голов в 18 турах.",
+    "injuriesAndContext": "Данных о травмах нет, поэтому ключевым фактором становится турнирная мотивация: «Лидс» борется за место в топ-4 и после победы над «Халл Сити» намерен закрепиться в верхней части таблицы. «Эвертон» после ничьей с «Манчестер Сити» (0:0) постарается сыграть компактно, но его низкая результативность вызывает вопросы. Домашнее поле усиливает преимущество «Лидса».",
+    "trends": [
+      "«Лидс» выиграл 3 из последних 5 матчей и забил 10 голов в двух последних домашних встречах",
+      "«Эвертон» не побеждает в 5 последних турах (2 ничьи, 3 поражения)",
+      "В личных встречах «Лидс» не проигрывал «Эвертону» в последних двух матчах (1:1 и 1:0)"
+    ],
+    "market": "1",
+    "label": "Победа Лидс Юнайтед",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "«Лидс» находится в лучшей форме, выше в таблице и играет дома, а «Эвертон» испытывает серьёзные проблемы с результативностью. Личные встречи также не дают гостям преимущества. Победа хозяев выглядит наиболее вероятным исходом."
+  },
+  "result": null,
+  "generatedAt": "2026-12-31T08:48:53.012Z",
+  "updatedAt": "2026-12-31T08:48:53.012Z"
+}
