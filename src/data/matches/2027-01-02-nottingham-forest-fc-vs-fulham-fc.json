@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-02-nottingham-forest-fc-vs-fulham-fc",
+  "source": "football-data",
+  "externalId": "560729",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2027-01-02T15:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "standing": {
+      "position": 13,
+      "points": 19,
+      "played": 18,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 25
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Brighton Hove",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Sunderland",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Everton",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Man United",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Newcastle",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "standing": {
+      "position": 18,
+      "points": 13,
+      "played": 18,
+      "won": 2,
+      "draw": 7,
+      "lost": 9,
+      "goalsFor": 16,
+      "goalsAgainst": 29
+    },
+    "last5": [
+      {
+        "date": "2026-12-06",
+        "opponent": "Everton",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Brentford",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Leeds United",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Brighton Hove",
+        "score": "0:4",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Arsenal",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-03-15",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Fulham",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-12-22",
+      "homeTeam": "Fulham",
+      "awayTeam": "Nottingham",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-02-15",
+      "homeTeam": "Fulham",
+      "awayTeam": "Nottingham",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-09-28",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Fulham",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-04-02",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Fulham",
+      "homeScore": 3,
+      "awayScore": 1
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Ноттингем Форест подходит к матчу в лучшем состоянии, чем Фулхэм: хозяева набрали 5 очков в последних 5 турах, тогда как гости проиграли четыре матча подряд. С учётом слабой обороны Фулхэма и турнирной мотивации Ноттингема наиболее вероятен исход в пользу хозяев или их непоражение.",
+    "formAnalysis": "Ноттингем занимает 13-е место с 19 очками и в последних пяти матчах одержал одну победу при трёх ничьих и одном поражении, причём сумел отыграться с 0:2 в гостях против Ньюкасла. Фулхэм идёт 18-м с 13 очками и переживает серию из четырёх поражений подряд, пропустив в этих играх 11 мячей. Хозяева выглядят стабильнее в обороне и лучше готовы к борьбе за очки, тогда как гости демонстрируют серьёзный спад.",
+    "injuriesAndContext": "Данных о травмах в обеих командах нет, поэтому ключевым фактором становится турнирная мотивация: Ноттингем стремится оторваться от зоны борьбы за выживание, а Фулхэм находится в критическом положении. Свежие новости подтверждают, что Фулхэм потерпел четвёртое поражение подряд, а Ноттингем проявил характер, отыгравшись с 0:2 против Ньюкасла. Домашнее поле должно усилить преимущество хозяев.",
+    "trends": [
+      "Фулхэм проиграл 4 последних матча подряд",
+      "Ноттингем набрал 5 очков в последних 5 играх",
+      "В 4 из 5 последних матчей Фулхэма забивалось не менее 2 мячей"
+    ],
+    "market": "1X",
+    "label": "Непоражение хозяев (1X)",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Ноттингем находится в лучшей форме и играет дома против команды, которая проиграла четыре матча подряд. Фулхэм много пропускает и испытывает психологическое давление, поэтому ставка на непоражение хозяев выглядит наиболее надёжной при отсутствии коэффициентов."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:18.656Z",
+  "updatedAt": "2027-01-01T08:52:18.656Z"
+}

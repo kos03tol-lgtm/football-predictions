@@ -1,0 +1,167 @@
+{
+  "slug": "2027-01-02-torino-fc-vs-venezia-fc",
+  "source": "football-data",
+  "externalId": "558474",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "SA",
+    "name": "Серия А",
+    "country": "Италия"
+  },
+  "kickoffUtc": "2027-01-02T14:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Torino FC",
+    "shortName": "Torino",
+    "standing": {
+      "position": 11,
+      "points": 19,
+      "played": 16,
+      "won": 5,
+      "draw": 4,
+      "lost": 7,
+      "goalsFor": 22,
+      "goalsAgainst": 25
+    },
+    "last5": [
+      {
+        "date": "2026-11-21",
+        "opponent": "Napoli",
+        "score": "0:1",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Lazio",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Genoa",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Inter",
+        "score": "3:3",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Cagliari",
+        "score": "1:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Venezia FC",
+    "shortName": "Venezia FC",
+    "standing": {
+      "position": 19,
+      "points": 11,
+      "played": 16,
+      "won": 3,
+      "draw": 2,
+      "lost": 11,
+      "goalsFor": 11,
+      "goalsAgainst": 28
+    },
+    "last5": [
+      {
+        "date": "2026-11-22",
+        "opponent": "Juventus",
+        "score": "0:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Bologna",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Sassuolo",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Cagliari",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Monza",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2025-05-02",
+      "homeTeam": "Torino",
+      "awayTeam": "Venezia FC",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-08-30",
+      "homeTeam": "Venezia FC",
+      "awayTeam": "Torino",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2022-02-12",
+      "homeTeam": "Torino",
+      "awayTeam": "Venezia FC",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2021-09-27",
+      "homeTeam": "Venezia FC",
+      "awayTeam": "Torino",
+      "homeScore": 1,
+      "awayScore": 1
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Торино — явный фаворит в матче с аутсайдером Венецией. Хозяева набрали 7 очков в последних 5 турах против 5 у гостей, а разница мячей и турнирное положение значительно выше. Ожидается уверенная победа Торино.",
+    "formAnalysis": "Торино в последних 5 матчах одержал 1 победу, 2 ничьи и 2 поражения, но соперники были сильными (Наполи, Лацио, Интер). Венеция за тот же отрезок выиграла лишь раз, дважды сыграла вничью и дважды проиграла, причём крупно уступила Ювентусу (0:4). В турнирной таблице Торино занимает 11-е место с 19 очками, а Венеция — 19-е с 11 очками, что отражает разницу в классе.",
+    "injuriesAndContext": "Травм у обеих команд не зафиксировано, новостной контекст отсутствует. Торино играет дома, что даёт дополнительное преимущество, а мотивация хозяев выше: они стремятся укрепиться в середине таблицы, тогда как Венеция борется за выживание. Турнирная ситуация делает победу Торино крайне важной.",
+    "trends": [
+      "Торино не проигрывает Венеции в 3 из 4 последних личных встреч (1 победа, 2 ничьи).",
+      "Венеция в последних 5 матчах забила всего 3 мяча и пропустила 7.",
+      "Торино в последних 5 матчах забил 7 мячей, но пропустил 8 — играет результативно."
+    ],
+    "market": "1",
+    "label": "Победа Торино",
+    "probability": 62,
+    "odds": null,
+    "reasoning": "Торино превосходит Венецию по всем ключевым показателям: турнирное положение, форма, качество состава. Домашнее поле усиливает преимущество, а слабая атака гостей (11 голов в 16 турах) снижает их шансы на положительный результат. Коэффициенты отсутствуют, но вероятность победы хозяев оценивается как высокая."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:08.865Z",
+  "updatedAt": "2027-01-01T08:52:08.865Z"
+}

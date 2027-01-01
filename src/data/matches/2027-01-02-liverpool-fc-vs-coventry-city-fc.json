@@ -1,0 +1,157 @@
+{
+  "slug": "2027-01-02-liverpool-fc-vs-coventry-city-fc",
+  "source": "football-data",
+  "externalId": "560727",
+  "apiFootballFixtureId": 1557553,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2027-01-02T15:00:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "standing": {
+      "position": 4,
+      "points": 33,
+      "played": 18,
+      "won": 9,
+      "draw": 6,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 19
+    },
+    "last5": [
+      {
+        "date": "2026-12-09",
+        "opponent": "Porto",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Leeds United",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Tottenham",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Hull City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Aston Villa",
+        "score": "5:2",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "C. Bradley (Knee Injury)",
+      "H. Ekitike (Achilles Tendon Injury)",
+      "W. Endo (Calf Injury)",
+      "V. Munoz (Illness)",
+      "A. Nallo (Leg Injury)"
+    ]
+  },
+  "away": {
+    "name": "Coventry City FC",
+    "shortName": "Coventry City",
+    "standing": {
+      "position": 17,
+      "points": 16,
+      "played": 18,
+      "won": 5,
+      "draw": 1,
+      "lost": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 40
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Man United",
+        "score": "1:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Aston Villa",
+        "score": "0:6",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Bournemouth",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Chelsea",
+        "score": "1:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Brentford",
+        "score": "1:3",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "T. Awoniyi (Ankle Injury)",
+      "J. Eccles (Ankle Injury)",
+      "F. Onyeka (Red Card)",
+      "H. Wright (Muscle Injury)"
+    ]
+  },
+  "h2h": [],
+  "odds": {
+    "home": 1.25,
+    "draw": 6,
+    "away": 10,
+    "over25": 2.62,
+    "under25": 1.44,
+    "bttsYes": 3.5,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Ливерпуль набрал отличную форму, выиграв два из последних трёх матчей, и является явным фаворитом в игре с аутсайдером. Ковентри находится в глубоком кризисе, проиграв четыре из пяти последних встреч с общей разницей мячей 4:16. Ожидается уверенная победа хозяев.",
+    "formAnalysis": "Ливерпуль занимает 4-е место с 33 очками и в последних пяти турах одержал две победы, дважды сыграл вничью и потерпел одно поражение, забив 9 мячей. Особенно впечатляет волевая победа над Астон Виллой (5:2) в гостях. Ковентри идёт на 17-м месте с 16 очками и в последних пяти матчах потерпел четыре поражения и один раз сыграл вничью, пропустив 16 мячей. Разница в классе и текущей форме очевидна.",
+    "injuriesAndContext": "У Ливерпуля несколько травмированных (Брэдли, Экитике, Эндо, Муньос, Налло), но глубина состава позволяет компенсировать потери. Ковентри также испытывает кадровые проблемы: травмы Авoniyi, Экклза, Райта и дисквалификация Оньеки. Свежие новости подчёркивают боевой дух Ливерпуля после камбэка с Виллой, тогда как Ковентри продолжает страдать от разгромных поражений. Домашнее поле и турнирная мотивация (борьба за топ-4) дают хозяевам дополнительное преимущество.",
+    "trends": [
+      "Ливерпуль забил 5 мячей в последнем матче с Астон Виллой",
+      "Ковентри пропустил 16 мячей в последних 5 играх",
+      "Ливерпуль не проигрывает дома в АПЛ с начала сезона (6 побед, 3 ничьи)"
+    ],
+    "market": "1",
+    "label": "Победа Ливерпуля",
+    "probability": 80,
+    "odds": 1.25,
+    "reasoning": "Ливерпуль значительно превосходит Ковентри по всем показателям: место в таблице, форма, качество состава. Ковентри в ужасной форме и имеет серьёзные кадровые проблемы. Коэффициент на победу хозяев (1.25) отражает их статус явного фаворита, и вероятность победы оценивается в 80%, что делает этот исход наиболее надёжным."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:12.162Z",
+  "updatedAt": "2027-01-01T08:52:12.162Z"
+}

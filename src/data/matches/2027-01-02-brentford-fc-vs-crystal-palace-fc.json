@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-02-brentford-fc-vs-crystal-palace-fc",
+  "source": "football-data",
+  "externalId": "560723",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2027-01-02T15:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "standing": {
+      "position": 6,
+      "points": 29,
+      "played": 18,
+      "won": 7,
+      "draw": 8,
+      "lost": 3,
+      "goalsFor": 32,
+      "goalsAgainst": 18
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Man City",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Fulham",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Newcastle",
+        "score": "1:4",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Ipswich Town",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Coventry City",
+        "score": "3:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "standing": {
+      "position": 19,
+      "points": 13,
+      "played": 18,
+      "won": 3,
+      "draw": 4,
+      "lost": 11,
+      "goalsFor": 23,
+      "goalsAgainst": 41
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Aston Villa",
+        "score": "3:3",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Man United",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Sunderland",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Arsenal",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Bournemouth",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-05-17",
+      "homeTeam": "Brentford",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-11-01",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Brentford",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-01-26",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Brentford",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-08-18",
+      "homeTeam": "Brentford",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2023-12-30",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Brentford",
+      "homeScore": 3,
+      "awayScore": 1
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Брентфорд находится в хорошей форме и борется за еврокубки, тогда как Кристал Пэлас переживает затяжной кризис и занимает 19-е место. Хозяева имеют явное преимущество и должны как минимум не проиграть.",
+    "formAnalysis": "Брентфорд за последние 5 туров набрал 8 очков (2 победы, 2 ничьи, 1 поражение) и идёт на 6-м месте с 29 очками. Кристал Пэлас за тот же отрезок добыл лишь 5 очков (1 победа, 3 ничьи, 1 поражение) и остаётся в зоне вылета с 13 очками. Разница в классе и турнирном положении очевидна: хозяева значительно стабильнее, особенно в атаке (32 гола против 23).",
+    "injuriesAndContext": "Травм в обеих командах не указано, что позволяет рассчитывать на оптимальные составы. Свежие новости подтверждают, что Брентфорд вернулся на победный путь, обыграв Ковентри, а Кристал Пэлас продлил безвыигрышную серию до семи матчей, уступив Борнмуту. Домашнее поле и мотивация бороться за еврокубки дают хозяевам дополнительное преимущество.",
+    "trends": [
+      "Брентфорд не проигрывает в 4 из последних 5 матчей АПЛ",
+      "Кристал Пэлас не выигрывает в 6 из последних 7 игр во всех турнирах",
+      "В личных встречах Брентфорд одержал 2 победы в последних 5 матчах, ещё 1 ничья"
+    ],
+    "market": "1X",
+    "label": "Непоражение хозяев (1X)",
+    "probability": 75,
+    "odds": null,
+    "reasoning": "Брентфорд демонстрирует уверенную игру и находится в верхней половине таблицы, тогда как Кристал Пэлас борется за выживание и имеет худшую разницу мячей. Учитывая домашнее преимущество и мотивацию, вероятность того, что хозяева не проиграют, очень высока. Ставка на 1X выглядит надёжной с учётом текущей формы и турнирного контекста."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:21.329Z",
+  "updatedAt": "2027-01-01T08:52:21.329Z"
+}

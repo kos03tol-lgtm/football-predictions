@@ -1,0 +1,160 @@
+{
+  "slug": "2027-01-02-brighton-hove-albion-fc-vs-manchester-united-fc",
+  "source": "football-data",
+  "externalId": "560730",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PL",
+    "name": "АПЛ",
+    "country": "Англия"
+  },
+  "kickoffUtc": "2027-01-02T12:30:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "Brighton & Hove Albion FC",
+    "shortName": "Brighton Hove",
+    "standing": {
+      "position": 3,
+      "points": 34,
+      "played": 18,
+      "won": 10,
+      "draw": 4,
+      "lost": 4,
+      "goalsFor": 37,
+      "goalsAgainst": 12
+    },
+    "last5": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Nottingham",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Everton",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Ipswich Town",
+        "score": "4:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Fulham",
+        "score": "4:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-29",
+        "opponent": "Tottenham",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "standing": {
+      "position": 15,
+      "points": 17,
+      "played": 18,
+      "won": 4,
+      "draw": 5,
+      "lost": 9,
+      "goalsFor": 25,
+      "goalsAgainst": 35
+    },
+    "last5": [
+      {
+        "date": "2026-12-08",
+        "opponent": "RB Leipzig",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Crystal Palace",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Arsenal",
+        "score": "2:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-27",
+        "opponent": "Nottingham",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-30",
+        "opponent": "Sunderland",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-05-24",
+      "homeTeam": "Brighton Hove",
+      "awayTeam": "Man United",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "date": "2025-10-25",
+      "homeTeam": "Man United",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-01-19",
+      "homeTeam": "Man United",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 1,
+      "awayScore": 3
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Брайтон набрал отличную форму и уверенно идёт в топ-3, тогда как Манчестер Юнайтед переживает кризис и находится в нижней части таблицы. Несмотря на две недавние победы гостей, класс и статистика хозяев делают их явными фаворитами.",
+    "formAnalysis": "Брайтон за последние 5 матчей одержал 3 победы и 2 ничьи, забив 11 мячей и пропустив всего 2. Команда занимает 3-е место с 34 очками и лучшей разницей мячей (+25). Манчестер Юнайтед начал турнирный отрезок с двух поражений, но затем выиграл два матча подряд, однако общая статистика (15-е место, 17 очков) говорит о нестабильности. Гости забили 25 мячей, но пропустили 35, что указывает на слабую оборону.",
+    "injuriesAndContext": "Травм в обеих командах не указано, что позволяет тренерам рассчитывать на оптимальные составы. Из новостей известно, что Манчестер Юнайтед лишился талантливого форварда Джей Джей Гэбриэла, перешедшего в Реал Мадрид, а также продолжает зависеть от будущего Маркуса Рэшфорда, который находится в хорошей форме. Домашнее поле и турнирная мотивация Брайтона (борьба за лидерство) дают хозяевам дополнительное преимущество.",
+    "trends": [
+      "Брайтон забивает в среднем более 2 мячей за игру в последних 5 матчах",
+      "Манчестер Юнайтед пропускает в 4 из последних 5 игр",
+      "В личных встречах Брайтон одержал 2 победы в последних 3 матчах"
+    ],
+    "market": "1",
+    "label": "Победа Брайтона",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Брайтон демонстрирует стабильно высокий уровень игры, особенно в атаке, и имеет преимущество домашнего поля. Манчестер Юнайтед, несмотря на две победы, остаётся в нижней части таблицы с проблемной обороной. Личные встречи также favour Брайтон (2 победы в 3 матчах), что делает ставку на победу хозяев наиболее обоснованной."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:00.026Z",
+  "updatedAt": "2027-01-01T08:52:00.026Z"
+}

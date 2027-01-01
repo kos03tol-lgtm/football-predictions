@@ -1,0 +1,138 @@
+{
+  "slug": "2027-01-02-rayo-vallecano-de-madrid-vs-club-atl-tico-de-madrid",
+  "source": "football-data",
+  "externalId": "564807",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PD",
+    "name": "Ла Лига",
+    "country": "Испания"
+  },
+  "kickoffUtc": "2027-01-02T13:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Rayo Vallecano de Madrid",
+    "shortName": "Rayo Vallecano",
+    "standing": {
+      "position": 11,
+      "points": 21,
+      "played": 17,
+      "won": 6,
+      "draw": 3,
+      "lost": 8,
+      "goalsFor": 21,
+      "goalsAgainst": 32
+    },
+    "last5": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Real Betis",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Levante",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Athletic",
+        "score": "0:5",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Villarreal",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Málaga",
+        "score": "3:2",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "standing": {
+      "position": 3,
+      "points": 38,
+      "played": 18,
+      "won": 12,
+      "draw": 2,
+      "lost": 4,
+      "goalsFor": 39,
+      "goalsAgainst": 22
+    },
+    "last5": [],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-02-15",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Atleti",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-09-24",
+      "homeTeam": "Atleti",
+      "awayTeam": "Rayo Vallecano",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-04-24",
+      "homeTeam": "Atleti",
+      "awayTeam": "Rayo Vallecano",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-09-22",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Atleti",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-01-31",
+      "homeTeam": "Atleti",
+      "awayTeam": "Rayo Vallecano",
+      "homeScore": 2,
+      "awayScore": 1
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Атлетико — явный фаворит в матче против Райо Вальекано, несмотря на домашнее поле хозяев. Гости значительно превосходят соперника по турнирным показателям и составу, а также имеют положительный баланс личных встреч.",
+    "formAnalysis": "Райо Вальекано демонстрирует нестабильную игру: в последних пяти матчах три победы и два поражения, причём одно из них — разгромное 0:5 от Атлетика. Хозяева занимают 11-е место с 21 очком после 17 туров, их атака забивает немного (21 гол), а оборона пропускает много (32). Атлетико идёт третьим с 38 очками после 18 игр, имея отличную разницу мячей (+17) и 12 побед. Хотя последние пять матчей гостей неизвестны, их общий уровень и турнирное положение говорят о стабильно высоком классе.",
+    "injuriesAndContext": "Информация о травмах отсутствует у обеих команд, поэтому неизвестно, кто не сможет сыграть. Свежие новости не касаются этого матча, поэтому турнирная мотивация выходит на первый план: Атлетико борется за высокие места и место в Лиге чемпионов, тогда как Райо Вальекано стремится закрепиться в середине таблицы. Домашнее поле может помочь хозяевам, но класс гостей значительно выше.",
+    "trends": [
+      "Атлетико выиграл 4 из 5 последних личных встреч с Райо Вальекано",
+      "Райо Вальекано пропускает в среднем почти 2 гола за игру в Ла Лиге",
+      "Атлетико забивает в среднем более 2 голов за матч в чемпионате"
+    ],
+    "market": "2",
+    "label": "Победа Атлетико",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Атлетико имеет явное преимущество в классе и турнирном положении, а также успешно играет против Райо Вальекано в последних личных встречах. Несмотря на домашнее поле хозяев, разница в уровне команд слишком велика, чтобы ожидать иного исхода. Вероятность победы гостей оценивается как высокая, около 68%."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:02.818Z",
+  "updatedAt": "2027-01-01T08:52:02.818Z"
+}

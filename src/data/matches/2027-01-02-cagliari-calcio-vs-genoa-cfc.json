@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-02-cagliari-calcio-vs-genoa-cfc",
+  "source": "football-data",
+  "externalId": "558473",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "SA",
+    "name": "Серия А",
+    "country": "Италия"
+  },
+  "kickoffUtc": "2027-01-02T11:30:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Cagliari Calcio",
+    "shortName": "Cagliari",
+    "standing": {
+      "position": 13,
+      "points": 17,
+      "played": 16,
+      "won": 5,
+      "draw": 2,
+      "lost": 9,
+      "goalsFor": 11,
+      "goalsAgainst": 22
+    },
+    "last5": [
+      {
+        "date": "2026-11-21",
+        "opponent": "Como 1907",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Milan",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Fiorentina",
+        "score": "1:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Venezia FC",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Torino",
+        "score": "0:1",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Genoa CFC",
+    "shortName": "Genoa",
+    "standing": {
+      "position": 14,
+      "points": 17,
+      "played": 16,
+      "won": 5,
+      "draw": 2,
+      "lost": 9,
+      "goalsFor": 15,
+      "goalsAgainst": 27
+    },
+    "last5": [
+      {
+        "date": "2026-11-22",
+        "opponent": "Sassuolo",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Inter",
+        "score": "0:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Torino",
+        "score": "2:2",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Atalanta",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Udinese",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-01-12",
+      "homeTeam": "Genoa",
+      "awayTeam": "Cagliari",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-11-22",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Genoa",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "date": "2025-03-07",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Genoa",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-11-24",
+      "homeTeam": "Genoa",
+      "awayTeam": "Cagliari",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-04-29",
+      "homeTeam": "Genoa",
+      "awayTeam": "Cagliari",
+      "homeScore": 3,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Матч двух соседей по таблице, которые находятся в глубоком кризисе: «Кальяри» не выигрывает пять туров, «Дженоа» также проваливает последние игры. Обе команды крайне мало забивают и много пропускают, что делает ставку на низкую результативность наиболее обоснованной.",
+    "formAnalysis": "«Кальяри» в последних пяти матчах набрал лишь одно очко (ничья с «Венецией»), проиграв четыре встречи и забив всего один гол. «Дженоа» также набрал четыре очка в пяти турах, но после победы над «Сассуоло» потерпел три поражения с общим счётом 0:9. Обе команды имеют одинаковые показатели — по 17 очков после 16 туров, что подчёркивает их равенство и отсутствие явного фаворита. В атаке обе команды крайне неэффективны: «Кальяри» забил 11 мячей, «Дженоа» — 15, при этом пропустили 22 и 27 соответственно.",
+    "injuriesAndContext": "Данных о травмах и свежих новостях нет, поэтому контекст определяется исключительно турнирной ситуацией. Обе команды находятся в нижней части таблицы и остро нуждаются в очках, однако их форма и результативность не внушают оптимизма. Домашнее поле «Кальяри» не даёт существенного преимущества, учитывая всего одну ничью в последних пяти играх.",
+    "trends": [
+      "«Кальяри» не забивает в четырёх из последних пяти матчей",
+      "«Дженоа» пропустил 9 мячей в трёх последних поражениях",
+      "В личных встречах обе команды часто обмениваются голами, но текущая форма говорит о низкой результативности"
+    ],
+    "market": "UNDER_2_5",
+    "label": "Тотал меньше 2.5",
+    "probability": 62,
+    "odds": null,
+    "reasoning": "Обе команды демонстрируют крайне слабую атаку: «Кальяри» забил один гол в пяти турах, «Дженоа» — два. Суммарная результативность в последних матчах обеих команд редко превышает два мяча, а турнирная мотивация может привести к осторожной игре. Ставка на тотал меньше 2.5 выглядит наиболее безопасной в условиях отсутствия явного фаворита и низкой результативности."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:51:57.177Z",
+  "updatedAt": "2027-01-01T08:51:57.177Z"
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "2027-01-02-stade-brestois-29-vs-olympique-de-marseille",
+  "source": "football-data",
+  "externalId": "559587",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "FL1",
+    "name": "Лига 1",
+    "country": "Франция"
+  },
+  "kickoffUtc": "2027-01-02T16:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Stade Brestois 29",
+    "shortName": "Brest",
+    "standing": {
+      "position": 9,
+      "points": 21,
+      "played": 14,
+      "won": 6,
+      "draw": 3,
+      "lost": 5,
+      "goalsFor": 23,
+      "goalsAgainst": 17
+    },
+    "last5": [
+      {
+        "date": "2026-11-08",
+        "opponent": "Olympique Lyon",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "Strasbourg",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Paris FC",
+        "score": "1:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Stade Rennais",
+        "score": "3:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Troyes",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille",
+    "standing": {
+      "position": 2,
+      "points": 27,
+      "played": 14,
+      "won": 9,
+      "draw": 0,
+      "lost": 5,
+      "goalsFor": 29,
+      "goalsAgainst": 18
+    },
+    "last5": [
+      {
+        "date": "2026-11-08",
+        "opponent": "RC Lens",
+        "score": "2:1",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "Le Mans",
+        "score": "2:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Auxerre",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Nice",
+        "score": "1:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Olympique Lyon",
+        "score": "2:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-02-20",
+      "homeTeam": "Brest",
+      "awayTeam": "Marseille",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-11-08",
+      "homeTeam": "Marseille",
+      "awayTeam": "Brest",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-04-27",
+      "homeTeam": "Marseille",
+      "awayTeam": "Brest",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-08-17",
+      "homeTeam": "Brest",
+      "awayTeam": "Marseille",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "date": "2024-02-18",
+      "homeTeam": "Brest",
+      "awayTeam": "Marseille",
+      "homeScore": 1,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Марсель подходит к матчу в отличной форме и занимает второе место, тогда как Брест после трёх побед подряд проиграл два последних тура. Гости выглядят фаворитами, но домашнее поле и история личных встреч на «Стад Франсис Ле Бле» оставляют хозяевам шанс на борьбу.",
+    "formAnalysis": "Брест набрал 21 очко в 14 турах и идёт девятым, однако его последние пять матчей нестабильны: три победы сменились двумя поражениями, причём дома команда уступила «Труа» 0:1. Марсель с 27 очками занимает второе место и выиграл четыре из пяти последних встреч, включая выездные победы над «Лансом», «Осером» и «Лионом». Разница в классе и стабильности явно в пользу гостей, хотя у Бреста есть преимущество своего поля.",
+    "injuriesAndContext": "Данных о травмах и свежих новостях нет, поэтому ключевым фактором остаётся турнирная мотивация: Марсель борется за высокие позиции, а Брест пытается закрепиться в верхней половине таблицы. Домашнее поле традиционно помогает Бресту, но в личных встречах Марсель часто доминирует, особенно на выезде.",
+    "trends": [
+      "Марсель выиграл 4 из последних 5 матчей во всех турнирах",
+      "Брест проиграл 2 последних матча подряд",
+      "В 4 из 5 последних личных встреч Марсель забивал не менее 3 голов",
+      "Брест в последних 5 матчах забил всего 7 голов, пропустив 5"
+    ],
+    "market": "2",
+    "label": "Победа Марселя",
+    "probability": 64,
+    "odds": null,
+    "reasoning": "Марсель находится в лучшей форме, выше в таблице и имеет преимущество в личных встречах, особенно на выезде. Брест нестабилен и проиграл два последних матча, что снижает его шансы на положительный результат. Победа гостей выглядит наиболее вероятным исходом, хотя отсутствие коэффициентов не позволяет оценить ценность ставки."
+  },
+  "result": null,
+  "generatedAt": "2027-01-01T08:52:30.460Z",
+  "updatedAt": "2027-01-01T08:52:30.460Z"
+}
