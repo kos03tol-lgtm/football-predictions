@@ -10,7 +10,7 @@
   },
   "kickoffUtc": "2027-01-01T20:00:00Z",
   "isTopMatch": false,
-  "status": "scheduled",
+  "status": "finished",
   "home": {
     "name": "Leeds United FC",
     "shortName": "Leeds United",
@@ -168,7 +168,12 @@
     "odds": null,
     "reasoning": "«Лидс» находится в лучшей форме, выше в таблице и играет дома, а «Эвертон» испытывает серьёзные проблемы с результативностью. Личные встречи также не дают гостям преимущества. Победа хозяев выглядит наиболее вероятным исходом."
   },
-  "result": null,
+  "result": {
+    "homeScore": 3,
+    "awayScore": 1,
+    "outcome": "hit",
+    "settledAt": "2027-01-02T04:35:24.452Z"
+  },
   "generatedAt": "2026-12-31T08:48:53.012Z",
-  "updatedAt": "2026-12-31T08:48:53.012Z"
+  "updatedAt": "2027-01-02T04:35:24.452Z"
 }
