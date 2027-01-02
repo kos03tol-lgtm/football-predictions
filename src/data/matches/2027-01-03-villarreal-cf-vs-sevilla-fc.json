@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-03-villarreal-cf-vs-sevilla-fc",
+  "source": "football-data",
+  "externalId": "564806",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "PD",
+    "name": "Ла Лига",
+    "country": "Испания"
+  },
+  "kickoffUtc": "2027-01-03T13:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Villarreal CF",
+    "shortName": "Villarreal",
+    "standing": {
+      "position": 7,
+      "points": 27,
+      "played": 17,
+      "won": 8,
+      "draw": 3,
+      "lost": 6,
+      "goalsFor": 29,
+      "goalsAgainst": 21
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Celta",
+        "score": "2:1",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Real Sociedad",
+        "score": "3:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-08",
+        "opponent": "Sabah FK",
+        "score": "4:2",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Rayo Vallecano",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Osasuna",
+        "score": "3:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Sevilla FC",
+    "shortName": "Sevilla FC",
+    "standing": {
+      "position": 5,
+      "points": 29,
+      "played": 17,
+      "won": 8,
+      "draw": 5,
+      "lost": 4,
+      "goalsFor": 32,
+      "goalsAgainst": 23
+    },
+    "last5": [
+      {
+        "date": "2026-11-21",
+        "opponent": "Real Betis",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Real Sociedad",
+        "score": "4:2",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Málaga",
+        "score": "6:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-11",
+        "opponent": "Elche",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Santander",
+        "score": "4:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-05-13",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Sevilla FC",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "date": "2025-09-23",
+      "homeTeam": "Sevilla FC",
+      "awayTeam": "Villarreal",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-05-25",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Sevilla FC",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-08-23",
+      "homeTeam": "Sevilla FC",
+      "awayTeam": "Villarreal",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2024-05-11",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Sevilla FC",
+      "homeScore": 3,
+      "awayScore": 2
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Матч двух результативных команд, которые подходят в отличной форме: Вильярреал выиграл все пять последних игр, а Севилья не проигрывает пять туров и забивает очень много. Ожидается открытая игра с голами с обеих сторон, где небольшое преимущество может быть у хозяев за счёт домашнего поля.",
+    "formAnalysis": "Вильярреал идёт на 7-м месте с 27 очками и выдал идеальную серию из пяти побед, забив в каждом из этих матчей минимум два гола. Севилья расположилась выше, на 5-м месте с 29 очками, и в последних пяти турах одержала три победы при двух ничьих, включая разгромы 6:1 и 4:0. По атаке гости даже продуктивнее: 32 забитых мяча против 29 у хозяев, а разница мячей у команд практически идентична. Обе команды находятся в верхней части таблицы и ведут борьбу за еврокубковые позиции, поэтому мотивация максимальная.",
+    "injuriesAndContext": "В переданных данных травмы у обеих команд не указаны, поэтому состав можно считать близким к оптимальному. Свежий новостной контекст отмечает Севилью как одну из команд-сюрпризов, претендующих на высокие места, что подтверждает её уверенный ход. Домашнее поле даёт Вильярреалу небольшой перевес, но турнирная мотивация у обеих сторон одинакова высока.",
+    "trends": [
+      "Вильярреал выиграл 5 из 5 последних матчей и забивал минимум 2 гола в каждом",
+      "Севилья не проигрывает 5 туров подряд и забила 15 мячей в последних 5 играх",
+      "В 4 из 5 последних личных встреч забивали обе команды, а тотал превышал 2.5"
+    ],
+    "market": "BTTS_YES",
+    "label": "Обе забьют — да",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Обе команды находятся в отличной атакующей форме: Вильярреал забивает сериями, а Севилья в последних матчах оформляла разгромы. Личные встречи также регулярно получаются результативными с голами с обеих сторон. С учётом отсутствия данных о серьёзных травмах и высокой мотивации обеих команд ставка на голы в обе стороны выглядит наиболее обоснованной."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:11.605Z",
+  "updatedAt": "2027-01-02T08:42:11.605Z"
+}

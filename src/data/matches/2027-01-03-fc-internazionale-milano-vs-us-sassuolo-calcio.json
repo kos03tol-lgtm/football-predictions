@@ -1,0 +1,190 @@
+{
+  "slug": "2027-01-03-fc-internazionale-milano-vs-us-sassuolo-calcio",
+  "source": "football-data",
+  "externalId": "558476",
+  "apiFootballFixtureId": 1550252,
+  "league": {
+    "code": "SA",
+    "name": "Серия А",
+    "country": "Италия"
+  },
+  "kickoffUtc": "2027-01-03T11:30:00Z",
+  "isTopMatch": true,
+  "status": "scheduled",
+  "home": {
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter",
+    "standing": {
+      "position": 2,
+      "points": 37,
+      "played": 16,
+      "won": 11,
+      "draw": 4,
+      "lost": 1,
+      "goalsFor": 48,
+      "goalsAgainst": 25
+    },
+    "last5": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Genoa",
+        "score": "4:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Frosinone",
+        "score": "4:4",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Dortmund",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Torino",
+        "score": "3:3",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-18",
+        "opponent": "Lecce",
+        "score": "5:1",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": [
+      "F. Dimarco (Thigh Injury)"
+    ]
+  },
+  "away": {
+    "name": "US Sassuolo Calcio",
+    "shortName": "Sassuolo",
+    "standing": {
+      "position": 15,
+      "points": 15,
+      "played": 16,
+      "won": 4,
+      "draw": 3,
+      "lost": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 34
+    },
+    "last5": [
+      {
+        "date": "2026-11-22",
+        "opponent": "Genoa",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Napoli",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Venezia FC",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Lecce",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Parma",
+        "score": "4:1",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": [
+      "V. Adzic (Knee Injury)",
+      "D. Berardi (Yellow Cards)",
+      "D. Boloca (Muscle Injury)",
+      "I. Kone (Broken Leg)",
+      "F. Leysen (Knee Injury - ACL)"
+    ]
+  },
+  "h2h": [
+    {
+      "date": "2026-02-08",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Inter",
+      "homeScore": 0,
+      "awayScore": 5
+    },
+    {
+      "date": "2025-09-21",
+      "homeTeam": "Inter",
+      "awayTeam": "Sassuolo",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-05-04",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Inter",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2023-09-27",
+      "homeTeam": "Inter",
+      "awayTeam": "Sassuolo",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "date": "2023-05-13",
+      "homeTeam": "Inter",
+      "awayTeam": "Sassuolo",
+      "homeScore": 4,
+      "awayScore": 2
+    }
+  ],
+  "odds": {
+    "home": 1.22,
+    "draw": 6.5,
+    "away": 10,
+    "over25": 2.5,
+    "under25": 1.5,
+    "bttsYes": 3.5,
+    "bookmaker": "William Hill"
+  },
+  "ai": {
+    "summary": "Интер — явный фаворит в матче с Сассуоло: хозяева идут вторыми в таблице и демонстрируют мощную атаку, тогда как гости борются за выживание и испытывают кадровые проблемы. Ожидается уверенная победа Интера с возможным крупным счётом.",
+    "formAnalysis": "Интер набрал 11 очков в последних 5 турах (3 победы, 2 ничьи, 1 поражение), забив 17 голов, но пропустив 10. Сассуоло за тот же отрезок добыл 7 очков (2 победы, 1 ничья, 2 поражения) с разницей мячей 6:5. В таблице разрыв огромен: Интер имеет 37 очков против 15 у Сассуоло. Атака Интера (48 голов) — лучшая в лиге, а оборона гостей (34 пропущенных) — одна из худших.",
+    "injuriesAndContext": "У Интера травмирован Димарко, но глубина состава позволяет компенсировать потерю. Сассуоло лишился сразу пяти игроков основы, включая Беррарди (дисквалификация) и Коне (перелом ноги), что серьёзно ослабляет атаку и центр поля. Домашнее поле и турнирная мотивация (борьба за титул) дают Интеру дополнительное преимущество. Новостной контекст не содержит релевантной информации о матче.",
+    "trends": [
+      "Интер забил 4+ гола в 3 из последних 5 матчей.",
+      "Сассуоло пропустил 2+ гола в 3 из последних 5 игр.",
+      "В 4 из последних 5 личных встреч Интер забивал 2+ мяча."
+    ],
+    "market": "1",
+    "label": "Победа Интера",
+    "probability": 80,
+    "odds": 1.22,
+    "reasoning": "Интер значительно превосходит Сассуоло по всем показателям: класс состава, турнирная мотивация, домашнее поле и статистика личных встреч (4 победы в последних 5). Коэффициент 1.22 отражает высокую вероятность победы хозяев, а кадровые потери гостей делают сенсацию маловероятной."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:08.240Z",
+  "updatedAt": "2027-01-02T08:42:08.240Z"
+}

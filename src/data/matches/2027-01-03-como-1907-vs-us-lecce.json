@@ -1,0 +1,167 @@
+{
+  "slug": "2027-01-03-como-1907-vs-us-lecce",
+  "source": "football-data",
+  "externalId": "558470",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "SA",
+    "name": "Серия А",
+    "country": "Италия"
+  },
+  "kickoffUtc": "2027-01-03T14:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Como 1907",
+    "shortName": "Como 1907",
+    "standing": {
+      "position": 5,
+      "points": 33,
+      "played": 16,
+      "won": 10,
+      "draw": 3,
+      "lost": 3,
+      "goalsFor": 26,
+      "goalsAgainst": 14
+    },
+    "last5": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Juventus",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Monza",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Real Betis",
+        "score": "0:0",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Bologna",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-19",
+        "opponent": "Milan",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "US Lecce",
+    "shortName": "Lecce",
+    "standing": {
+      "position": 16,
+      "points": 13,
+      "played": 16,
+      "won": 4,
+      "draw": 1,
+      "lost": 11,
+      "goalsFor": 15,
+      "goalsAgainst": 33
+    },
+    "last5": [
+      {
+        "date": "2026-11-21",
+        "opponent": "Lazio",
+        "score": "0:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Atalanta",
+        "score": "1:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Napoli",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Sassuolo",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-18",
+        "opponent": "Inter",
+        "score": "1:5",
+        "result": "L",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-02-28",
+      "homeTeam": "Como 1907",
+      "awayTeam": "Lecce",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "date": "2025-12-27",
+      "homeTeam": "Lecce",
+      "awayTeam": "Como 1907",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "date": "2025-04-19",
+      "homeTeam": "Lecce",
+      "awayTeam": "Como 1907",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "date": "2024-12-30",
+      "homeTeam": "Como 1907",
+      "awayTeam": "Lecce",
+      "homeScore": 2,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Como 1907 находится в отличной форме и занимает 5-е место, тогда как Lecce борется за выживание на 16-й строчке. Хозяева имеют явное преимущество как по текущим результатам, так и по личным встречам, где они выиграли все последние матчи с крупным счётом. Ожидается уверенная победа Como.",
+    "formAnalysis": "Como за последние 5 матчей одержал 2 победы, 2 ничьи и потерпел 1 поражение, при этом дома команда выглядит особенно сильно, разгромив Juventus 3:0. Lecce в последних 5 играх выиграл лишь однажды, уступив в 4 матчах с общей разницей мячей 3:11, что говорит о серьёзных проблемах в обороне. В турнирной таблице разрыв между командами составляет 20 очков, и Como явно превосходит соперника по всем ключевым показателям.",
+    "injuriesAndContext": "Данных о травмах нет, как и свежих новостей, поэтому контекст определяется турнирной мотивацией: Como борется за еврокубковые места, а Lecce — за сохранение прописки в Серии А. Домашнее поле должно стать дополнительным фактором для хозяев, которые в этом сезоне уже обыгрывали Lecce со счётом 3:1.",
+    "trends": [
+      "Como выиграл все 4 последние личные встречи с Lecce с общим счётом 11:1",
+      "Lecce пропускает в среднем более 2 мячей за игру в последних 5 турах",
+      "Como набрал 33 очка в 16 турах и занимает 5-е место, демонстрируя стабильность"
+    ],
+    "market": "1",
+    "label": "Победа Como 1907",
+    "probability": 72,
+    "odds": null,
+    "reasoning": "Como значительно превосходит Lecce по форме, турнирному положению и истории личных встреч. Гости находятся в зоне вылета и имеют одну из худших оборон в лиге, что делает победу хозяев наиболее вероятным исходом. Отсутствие коэффициентов не меняет логики прогноза."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:20.806Z",
+  "updatedAt": "2027-01-02T08:42:20.806Z"
+}

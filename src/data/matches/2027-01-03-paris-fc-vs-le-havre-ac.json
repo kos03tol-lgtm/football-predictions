@@ -1,0 +1,153 @@
+{
+  "slug": "2027-01-03-paris-fc-vs-le-havre-ac",
+  "source": "football-data",
+  "externalId": "559591",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "FL1",
+    "name": "Лига 1",
+    "country": "Франция"
+  },
+  "kickoffUtc": "2027-01-03T16:15:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Paris FC",
+    "shortName": "Paris FC",
+    "standing": {
+      "position": 3,
+      "points": 24,
+      "played": 14,
+      "won": 7,
+      "draw": 3,
+      "lost": 4,
+      "goalsFor": 21,
+      "goalsAgainst": 13
+    },
+    "last5": [
+      {
+        "date": "2026-11-07",
+        "opponent": "Auxerre",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "Angers SCO",
+        "score": "4:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Brest",
+        "score": "0:1",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Le Mans",
+        "score": "0:0",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "PSG",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Le Havre AC",
+    "shortName": "Le Havre",
+    "standing": {
+      "position": 18,
+      "points": 8,
+      "played": 14,
+      "won": 2,
+      "draw": 2,
+      "lost": 10,
+      "goalsFor": 14,
+      "goalsAgainst": 28
+    },
+    "last5": [
+      {
+        "date": "2026-11-08",
+        "opponent": "Lorient",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-20",
+        "opponent": "Troyes",
+        "score": "1:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Strasbourg",
+        "score": "1:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "RC Lens",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Le Mans",
+        "score": "2:0",
+        "result": "W",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-03-22",
+      "homeTeam": "Paris FC",
+      "awayTeam": "Le Havre",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-12-07",
+      "homeTeam": "Le Havre",
+      "awayTeam": "Paris FC",
+      "homeScore": 0,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Paris FC уверенно идёт в тройке, тогда как Le Havre борется за выживание. Хозяева имеют явное преимущество в классе и мотивации, особенно на домашнем поле, где они уже разгромили Angers со счётом 4:0.",
+    "formAnalysis": "Paris FC за последние 5 туров одержал 2 победы, 1 ничью и 2 поражения, но оба поражения — от грозных соперников (Brest и PSG). Le Havre, несмотря на 2 победы в последних двух матчах, в целом провёл слабый отрезок с тремя поражениями подряд ранее. Разница в таблице огромна: 24 очка против 8, и хозяева на 15 позиций выше. Атака Paris FC (21 гол) значительно продуктивнее, а оборона надёжнее (13 пропущенных против 28 у гостей).",
+    "injuriesAndContext": "Травм у обеих команд не зафиксировано, что позволяет тренерам рассчитывать на оптимальные составы. В новостях Paris FC называют сюрпризом среди претендентов на высокие места в Европе, что подтверждает их амбиции и мотивацию удержаться в зоне Лиги чемпионов. Le Havre находится в зоне вылета и отчаянно нуждается в очках, но домашнее поле и турнирная мотивация хозяев должны сыграть решающую роль.",
+    "trends": [
+      "Paris FC выиграл 2 из 3 домашних матчей в последних 5 турах, включая разгром Angers (4:0).",
+      "Le Havre пропускает в среднем 2 гола за игру в последних 5 матчах (10 пропущенных).",
+      "В личных встречах Paris FC не проигрывает Le Havre: победа 3:2 и ничья 0:0."
+    ],
+    "market": "1",
+    "label": "Победа Paris FC",
+    "probability": 70,
+    "odds": null,
+    "reasoning": "Paris FC имеет подавляющее преимущество по всем ключевым показателям: положение в таблице, разница мячей, форма и история личных встреч. Le Havre крайне нестабилен и слаб в обороне, что делает победу хозяев наиболее вероятным исходом. Отсутствие травм у обеих команд усиливает уверенность в этом прогнозе."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:34.062Z",
+  "updatedAt": "2027-01-02T08:42:34.062Z"
+}

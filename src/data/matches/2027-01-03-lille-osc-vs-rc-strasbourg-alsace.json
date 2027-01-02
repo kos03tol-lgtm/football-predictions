@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-03-lille-osc-vs-rc-strasbourg-alsace",
+  "source": "football-data",
+  "externalId": "559593",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "FL1",
+    "name": "Лига 1",
+    "country": "Франция"
+  },
+  "kickoffUtc": "2027-01-03T16:15:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Lille OSC",
+    "shortName": "Lille",
+    "standing": {
+      "position": 7,
+      "points": 22,
+      "played": 14,
+      "won": 6,
+      "draw": 4,
+      "lost": 4,
+      "goalsFor": 16,
+      "goalsAgainst": 13
+    },
+    "last5": [
+      {
+        "date": "2026-11-25",
+        "opponent": "Bayern",
+        "score": "2:1",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Le Mans",
+        "score": "1:2",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Auxerre",
+        "score": "1:1",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-09",
+        "opponent": "Stuttgart",
+        "score": "1:0",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Lorient",
+        "score": "0:2",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "RC Strasbourg Alsace",
+    "shortName": "Strasbourg",
+    "standing": {
+      "position": 15,
+      "points": 13,
+      "played": 14,
+      "won": 4,
+      "draw": 1,
+      "lost": 9,
+      "goalsFor": 21,
+      "goalsAgainst": 27
+    },
+    "last5": [
+      {
+        "date": "2026-11-06",
+        "opponent": "Toulouse",
+        "score": "1:3",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "Brest",
+        "score": "0:1",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Le Havre",
+        "score": "3:1",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Lorient",
+        "score": "0:2",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Angers SCO",
+        "score": "0:1",
+        "result": "L",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-01-25",
+      "homeTeam": "Lille",
+      "awayTeam": "Strasbourg",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "date": "2025-11-09",
+      "homeTeam": "Strasbourg",
+      "awayTeam": "Lille",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-01-25",
+      "homeTeam": "Strasbourg",
+      "awayTeam": "Lille",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-09-21",
+      "homeTeam": "Lille",
+      "awayTeam": "Strasbourg",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "date": "2024-04-21",
+      "homeTeam": "Lille",
+      "awayTeam": "Strasbourg",
+      "homeScore": 1,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Лилль занимает более высокое место в таблице и имеет преимущество домашнего поля, но его форма нестабильна. Страсбур проиграл четыре из пяти последних матчей и выглядит уязвимым, однако история личных встреч говорит о том, что гости умеют навязывать борьбу. Оптимальным выглядит вариант с непроигрышем хозяев, учитывая их турнирную мотивацию и слабую текущую игру соперника.",
+    "formAnalysis": "Лилль набрал 22 очка в 14 турах и идёт седьмым, но в последних пяти матчах чередует победы с поражениями: две победы, одна ничья и два поражения. Особенно тревожит домашняя игра — недавняя осечка с «Лорьяном» (0:2) на выезде и ничья с «Осером» дома показывают нестабильность. Страсбур находится на 15-м месте с 13 очками и проиграл четыре из пяти последних встреч, пропустив в них восемь мячей. Разница в классе и таблице ощутима, но форма обеих команд далека от идеальной.",
+    "injuriesAndContext": "Данных о травмах и свежих новостях нет, поэтому контекст определяется турнирной ситуацией. Лилль борется за место в верхней половине таблицы и должен использовать домашний фактор против команды из зоны риска. Страсбур находится близко к опасной зоне и будет цепляться за очки, но его недавние результаты не внушают доверия.",
+    "trends": [
+      "Лилль выиграл только 2 из последних 5 матчей, но обе победы были с минимальным счётом",
+      "Страсбур проиграл 4 из последних 5 игр, пропуская в среднем более полутора мячей",
+      "В последних пяти личных встречах Страсбур одержал три победы, что добавляет интриги"
+    ],
+    "market": "1X",
+    "label": "Непоражение хозяев (1X)",
+    "probability": 68,
+    "odds": null,
+    "reasoning": "Лилль выше в таблице, играет дома и мотивирован, тогда как Страсбур в плохой форме и пропускает много. При этом нестабильность хозяев и успешная история гостей в личных встречах делают ставку на чистую победу рискованной. Непроигрыш Лилля покрывает оба вероятных сценария — победу или ничью — и выглядит наиболее сбалансированным выбором."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:30.788Z",
+  "updatedAt": "2027-01-02T08:42:30.788Z"
+}

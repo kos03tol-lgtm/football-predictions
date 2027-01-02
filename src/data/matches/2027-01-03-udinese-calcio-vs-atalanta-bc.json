@@ -1,0 +1,174 @@
+{
+  "slug": "2027-01-03-udinese-calcio-vs-atalanta-bc",
+  "source": "football-data",
+  "externalId": "558469",
+  "apiFootballFixtureId": null,
+  "league": {
+    "code": "SA",
+    "name": "Серия А",
+    "country": "Италия"
+  },
+  "kickoffUtc": "2027-01-03T14:00:00Z",
+  "isTopMatch": false,
+  "status": "scheduled",
+  "home": {
+    "name": "Udinese Calcio",
+    "shortName": "Udinese",
+    "standing": {
+      "position": 18,
+      "points": 12,
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "goalsFor": 18,
+      "goalsAgainst": 33
+    },
+    "last5": [
+      {
+        "date": "2026-11-22",
+        "opponent": "Bologna",
+        "score": "1:1",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Fiorentina",
+        "score": "1:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Juventus",
+        "score": "0:4",
+        "result": "L",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-11",
+        "opponent": "Frosinone",
+        "score": "2:3",
+        "result": "L",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Genoa",
+        "score": "2:0",
+        "result": "W",
+        "isHome": false
+      }
+    ],
+    "injuries": []
+  },
+  "away": {
+    "name": "Atalanta BC",
+    "shortName": "Atalanta",
+    "standing": {
+      "position": 9,
+      "points": 23,
+      "played": 16,
+      "won": 6,
+      "draw": 5,
+      "lost": 5,
+      "goalsFor": 30,
+      "goalsAgainst": 29
+    },
+    "last5": [
+      {
+        "date": "2026-11-22",
+        "opponent": "Inter",
+        "score": "4:4",
+        "result": "D",
+        "isHome": true
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Lecce",
+        "score": "2:1",
+        "result": "W",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Lazio",
+        "score": "2:2",
+        "result": "D",
+        "isHome": false
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Genoa",
+        "score": "3:0",
+        "result": "W",
+        "isHome": true
+      },
+      {
+        "date": "2026-12-20",
+        "opponent": "Napoli",
+        "score": "2:2",
+        "result": "D",
+        "isHome": true
+      }
+    ],
+    "injuries": []
+  },
+  "h2h": [
+    {
+      "date": "2026-03-07",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Udinese",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "date": "2025-11-01",
+      "homeTeam": "Udinese",
+      "awayTeam": "Atalanta",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2025-01-11",
+      "homeTeam": "Udinese",
+      "awayTeam": "Atalanta",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "date": "2024-11-10",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Udinese",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2024-01-27",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Udinese",
+      "homeScore": 2,
+      "awayScore": 0
+    }
+  ],
+  "odds": null,
+  "ai": {
+    "summary": "Удинезе находится в зоне вылета и отчаянно нуждается в очках, но Аталанта заметно сильнее по составу и результатам. Ожидается упорный матч с высокой вероятностью голов от обеих команд.",
+    "formAnalysis": "Удинезе за последние 5 туров набрал 7 очков (2 победы, 1 ничья, 2 поражения), но пропустил 8 мячей, включая разгром от Ювентуса (0:4). Аталанта в последних 5 матчах не проигрывала (2 победы, 3 ничьи), забивая в среднем более двух мячей за игру. В таблице Аталанта занимает 9-е место с 23 очками, тогда как Удинезе — 18-е с 12 очками. Гости демонстрируют более стабильную атаку, но и оборона Аталанты небезупречна (29 пропущенных).",
+    "injuriesAndContext": "Данных о травмах и свежих новостях нет, поэтому контекст определяется турнирной мотивацией: Удинезе борется за выживание и будет играть агрессивно дома, а Аталанта стремится подняться в верхнюю часть таблицы. Домашнее поле может помочь хозяевам, но класс гостей выше.",
+    "trends": [
+      "Аталанта не проигрывает в последних 5 матчах",
+      "Удинезе пропускает в среднем более 2 мячей за игру в последних 5 турах",
+      "В 4 из 5 последних матчей Аталанты забивали обе команды"
+    ],
+    "market": "BTTS_YES",
+    "label": "Обе забьют — да",
+    "probability": 64,
+    "odds": null,
+    "reasoning": "Аталанта стабильно забивает, а Удинезе дома способен поразить ворота, особенно в борьбе за выживание. Оборона обеих команд не отличается надёжностью, что делает ставку на голы обеих команд оптимальной."
+  },
+  "result": null,
+  "generatedAt": "2027-01-02T08:42:23.325Z",
+  "updatedAt": "2027-01-02T08:42:23.325Z"
+}
